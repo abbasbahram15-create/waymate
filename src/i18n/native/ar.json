@@ -1,0 +1,6 @@
+{
+  "CFBundleDisplayName": "Axiaway",
+  "NSLocationWhenInUseUsageDescription": "يستخدم Axiaway موقعك لعرض الخريطة من حولك، وإرشادك خطوة بخطوة، والعثور على سائقي التكسي القريبين منك.",
+  "NSPhotoLibraryUsageDescription": "يستخدم Axiaway صورك لتتمكن من إضافة صورة شخصية ومستندات السائق.",
+  "NSCameraUsageDescription": "يستخدم Axiaway الكاميرا لتتمكن من تصوير مستندات السائق."
+}

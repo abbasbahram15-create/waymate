@@ -1,0 +1,217 @@
+{
+  "seatCount_zero": "بلا مقاعد",
+  "seatCount_one": "مقعد واحد",
+  "seatCount_two": "مقعدان",
+  "seatCount_few": "{{value}} مقاعد",
+  "seatCount_many": "{{value}} مقعداً",
+  "seatCount_other": "{{value}} مقعد",
+  "peopleCount_zero": "لا أحد",
+  "peopleCount_one": "شخص واحد",
+  "peopleCount_two": "شخصان",
+  "peopleCount_few": "{{value}} أشخاص",
+  "peopleCount_many": "{{value}} شخصاً",
+  "peopleCount_other": "{{value}} شخص",
+  "inbox": {
+    "title": "الرسائل",
+    "subtitle": "محادثاتك مع السائقين والركاب",
+    "emptyTitle": "لا توجد محادثات بعد",
+    "emptyMessage": "ابحث عن سائق قريب منك وألقِ عليه التحية. ستظهر محادثاتك هنا.",
+    "emptyAction": "ابحث عن سائق",
+    "offline": "أنت غير متصل. نعرض محادثاتك المحفوظة وستُحدَّث عند عودة الاتصال.",
+    "groupTitle": "مجموعة الرحلة",
+    "groupMembers": "{{names}}",
+    "unreadA11y": "{{name}}، {{count}} غير مقروءة. {{preview}}",
+    "mutedA11y": "مكتومة",
+    "muted": "مكتومة",
+    "noMessages": "لا توجد رسائل بعد",
+    "preview": {
+      "you": "أنت: {{text}}",
+      "offer": "عرض سعر: {{price}}",
+      "yourOffer": "عرضت {{price}}",
+      "location": "شارك موقعاً",
+      "yourLocation": "شاركت موقعاً"
+    },
+    "actions": {
+      "mute": "كتم الإشعارات",
+      "unmute": "إلغاء كتم الإشعارات",
+      "delete": "حذف المحادثة",
+      "block": "حظر {{name}}",
+      "unblock": "إلغاء حظر {{name}}",
+      "open": "فتح المحادثة"
+    },
+    "deleteConfirm": {
+      "title": "حذف هذه المحادثة؟",
+      "message": "ستُحذف من هذا الهاتف فقط، وتعود إذا وصلت رسالة جديدة.",
+      "confirm": "حذف"
+    },
+    "blockConfirm": {
+      "title": "حظر {{name}}؟",
+      "message": "لن تصلك رسائله ولن يرى بلاغاتك ولا رحلاتك. يمكنك إلغاء الحظر من الإعدادات.",
+      "confirm": "حظر"
+    },
+    "deleted": "تم حذف المحادثة",
+    "blocked": "تم حظر {{name}}",
+    "unblocked": "تم إلغاء حظر {{name}}",
+    "muteOn": "تم كتم الإشعارات",
+    "muteOff": "الإشعارات مفعّلة"
+  },
+  "header": {
+    "driver": "سائق",
+    "rider": "راكب",
+    "verified": "موثّق",
+    "openProfile": "فتح الملف الشخصي لـ {{name}}",
+    "menu": "قائمة المحادثة",
+    "typing": "يكتب…",
+    "tripGroup": "مجموعة الرحلة",
+    "members": "{{names}}"
+  },
+  "menu": {
+    "profile": "عرض الملف الشخصي",
+    "trip": "عرض الرحلة",
+    "block": "حظر {{name}}",
+    "unblock": "إلغاء حظر {{name}}",
+    "report": "الإبلاغ عن {{name}}",
+    "blockConfirm": {
+      "title": "حظر {{name}}؟",
+      "message": "لن تصلك رسائله ولن يرى بلاغاتك ولا رحلاتك. يمكنك إلغاء الحظر من الإعدادات.",
+      "confirm": "حظر"
+    }
+  },
+  "trip": {
+    "banner": "{{when}}",
+    "view": "عرض الرحلة",
+    "route": "{{from}} إلى {{to}}"
+  },
+  "safety": {
+    "title": "محادثة آمنة",
+    "notice": "حافظ على احترام الحوار. لا يطلب Axiaway منك أبداً مالاً أو بيانات بطاقة.",
+    "dismiss": "فهمت"
+  },
+  "list": {
+    "loading": "جارٍ تحميل الرسائل…",
+    "loadError": "تعذّر تحميل هذه المحادثة.",
+    "empty": "ألقِ التحية على {{name}}",
+    "emptyGroup": "ألقِ التحية على مجموعة رحلتك",
+    "earlier": "رسائل أقدم",
+    "loadingEarlier": "جارٍ تحميل رسائل أقدم…",
+    "newMessages": "رسائل جديدة",
+    "toNewest": "الانتقال إلى أحدث رسالة",
+    "offline": "أنت غير متصل. نعرض الرسائل المحفوظة.",
+    "retryLoad": "حاول مرة أخرى"
+  },
+  "message": {
+    "you": "أنت",
+    "from": "{{name}} يقول",
+    "sentAt": "أُرسلت الساعة {{time}}",
+    "link": "رابط: {{link}}"
+  },
+  "status": {
+    "sending": "جارٍ الإرسال…",
+    "sent": "تم الإرسال",
+    "delivered": "تم التسليم",
+    "read": "تمت القراءة",
+    "failed": "لم تُرسل · اضغط لإعادة المحاولة",
+    "failedA11y": "لم تُرسل الرسالة. اضغط مرتين لإعادة المحاولة.",
+    "retrying": "جارٍ الإرسال مرة أخرى…"
+  },
+  "typing": {
+    "one": "{{name}} يكتب",
+    "many": "يكتب عدة أشخاص"
+  },
+  "quick": {
+    "label": "ردود سريعة",
+    "outside": "أنا بالخارج",
+    "late": "متأخر ٥ دقائق",
+    "onMyWay": "أنا في الطريق",
+    "whereExactly": "أين بالضبط؟"
+  },
+  "composer": {
+    "placeholder": "اكتب رسالة",
+    "send": "إرسال الرسالة",
+    "offer": "اقتراح سعر",
+    "location": "مشاركة الموقع",
+    "more": "المزيد",
+    "counter": "تبقّى {{count}}",
+    "blocked": "لقد حظرت {{name}}. ألغِ الحظر لتتمكن من المراسلة.",
+    "unblock": "إلغاء الحظر",
+    "offlineSend": "أنت غير متصل. رسالتك محفوظة ويمكن إرسالها عند عودة الاتصال."
+  },
+  "card": {
+    "title": "يبدو هذا كرقم بطاقة",
+    "message": "لا تشارك بيانات البطاقة في المحادثة أبداً. لا يطلبها Axiaway، ومن يطلبها قد يحاول خداعك.",
+    "edit": "تعديل الرسالة",
+    "sendAnyway": "إرسال على أي حال"
+  },
+  "link": {
+    "title": "فتح هذا الرابط؟",
+    "message": "{{host}} خارج Axiaway. افتح الروابط من الأشخاص الذين تثق بهم فقط.",
+    "open": "فتح الرابط",
+    "copied": "تم نسخ الرابط",
+    "failed": "تعذّر فتح هذا الرابط"
+  },
+  "offer": {
+    "sheetTitle": "اقتراح سعر",
+    "amount": "المبلغ",
+    "presets": "مبالغ شائعة",
+    "custom": "مبلغ آخر",
+    "customLabel": "مبلغك (دينار)",
+    "customPlaceholder": "مثلاً ٤٠٠٠",
+    "customError": "أدخل مبلغاً بين {{min}} و{{max}}.",
+    "per": "السعر يخص",
+    "perSeat": "لكل مقعد",
+    "perTrip": "الرحلة كاملة",
+    "perSeatAmount": "{{amount}} لكل مقعد",
+    "perTripAmount": "{{amount}} للرحلة",
+    "summary": "تقترح {{price}}",
+    "note": "تتفقان على السعر هنا وتدفع للسائق مباشرة. لا يتعامل Axiaway مع الأموال.",
+    "send": "إرسال العرض",
+    "cardTitle": "عرض سعر",
+    "yourOffer": "عرضك",
+    "theirOffer": "عرض من {{name}}",
+    "accept": "قبول",
+    "decline": "رفض",
+    "pending": "بانتظار الرد",
+    "pendingYou": "ردّ على هذا العرض",
+    "accepted": "تم الاتفاق",
+    "declined": "مرفوض",
+    "withdrawn": "استُبدل بعرض جديد",
+    "acceptedToast": "تم الاتفاق على السعر: {{price}}",
+    "declinedToast": "تم رفض العرض",
+    "payDirect": "ادفع للسائق مباشرة.",
+    "a11y": "{{who}} {{price}}. {{status}}"
+  },
+  "location": {
+    "title": "موقع مشارك",
+    "pickup": "نقطة الاستلام",
+    "mine": "موقعي",
+    "share": "مشاركة الموقع",
+    "shareTitle": "مشاركة موقعك؟",
+    "shareMessage": "{{name}} فقط سيراه في هذه المحادثة.",
+    "shareMessageGroup": "سيراه كل من في هذه المحادثة.",
+    "shareConfirm": "مشاركة",
+    "show": "التوجّه إلى هناك",
+    "pickupShared": "تمت مشاركة نقطة الاستلام",
+    "sharedToast": "تمت مشاركة الموقع"
+  },
+  "errors": {
+    "rateLimited": "ترسل الرسائل بسرعة كبيرة. حاول مجدداً بعد {{seconds}} ث.",
+    "blocked": "لا يمكنك مراسلة هذا الشخص.",
+    "generic": "لم تصل الرسالة. اضغط عليها لإعادة المحاولة."
+  },
+  "system": {
+    "someone": "أحدهم",
+    "unknown": "تحديث",
+    "bookingRequested": "{{name}} طلب {{seats}}.",
+    "bookingConfirmed": "{{name}} أكّد الحجز.",
+    "bookingDeclined": "{{name}} رفض الحجز.",
+    "bookingCancelled": "{{name}} ألغى الحجز.",
+    "riderJoined": "{{name}} انضم إلى الرحلة.",
+    "riderLeft": "{{name}} غادر الرحلة.",
+    "tripStarted": "بدأت الرحلة.",
+    "tripCompleted": "اكتملت الرحلة. شكراً لك.",
+    "tripCancelled": "أُلغيت الرحلة.",
+    "tripCancelledReason": "أُلغيت الرحلة: {{reason}}",
+    "priceAgreed": "تم الاتفاق على السعر: {{price}}. ادفع للسائق مباشرة.",
+    "pickedUp": "تم استلام {{name}}."
+  }
+}

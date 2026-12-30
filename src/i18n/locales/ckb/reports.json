@@ -1,0 +1,93 @@
+{
+  "sheet": {
+    "title": "ڕاپۆرت لەسەر ڕێگا",
+    "tilesHint": "چی دەبینیت؟",
+    "subtypeTitle": "وردەکاری زیاتر (ئارەزوومەندانە)",
+    "noteLabel": "تێبینی (ئارەزوومەندانە)",
+    "notePlaceholder": "تێبینییەکی کورت زیاد بکە",
+    "send": "ناردن",
+    "sending": "دەنێردرێت…",
+    "a11yTile": "{{type}}",
+    "a11yTileSelected": "{{type}}، هەڵبژێردراو",
+    "parked": "کاتێک وەستاویت دەتوانیت تێبینی زیاد بکەیت"
+  },
+  "types": {
+    "traffic": "قەرەباڵغی",
+    "police": "پۆلیس",
+    "accident": "ڕووداو",
+    "hazard": "مەترسی",
+    "checkpoint": "خاڵی پشکنین",
+    "closure": "ڕێگا داخراوە"
+  },
+  "subtypes": {
+    "traffic_moderate": "مامناوەند",
+    "traffic_heavy": "قورس",
+    "traffic_standstill": "وەستاو",
+    "police_visible": "دیار",
+    "police_hidden": "شاراوە",
+    "accident_minor": "بچووک",
+    "accident_major": "گەورە",
+    "hazard_object": "شتێک لەسەر ڕێگا",
+    "hazard_pothole": "چاڵ",
+    "hazard_stopped_vehicle": "ئۆتۆمبێلی وەستاو",
+    "hazard_flood": "ئاوی کۆبووەوە",
+    "hazard_dust": "تەپوتۆز",
+    "hazard_fog": "تەم",
+    "hazard_construction": "کاری ڕێگا",
+    "checkpoint_normal": "هاتوچۆ ئاساییە",
+    "checkpoint_slow": "هاتوچۆ هێواشە",
+    "checkpoint_closed": "داخراوە",
+    "closure_full": "بەتەواوی داخراوە",
+    "closure_lane": "هێڵێک داخراوە"
+  },
+  "toast": {
+    "sent": "ڕاپۆرتەکە نێردرا",
+    "undo": "پاشگەزبوونەوە",
+    "undone": "ڕاپۆرتەکە سڕایەوە",
+    "rateLimited": "تکایە کەمێک چاوەڕێ بکە",
+    "failed": "نەتوانرا ڕاپۆرتەکە بنێردرێت. دووبارە هەوڵبدەرەوە."
+  },
+  "detail": {
+    "agoAway": "{{ago}} · {{distance}}",
+    "agoOnly": "{{ago}}",
+    "reportedBy": "ڕاپۆرتکراوە لەلایەن {{alias}}",
+    "level": "{{level}}",
+    "stillThere": "هێشتا ماوە",
+    "notThere": "نەماوە",
+    "thanks": "سوپاس بکە",
+    "thanked": "سوپاس کرا",
+    "remove": "ڕاپۆرتەکەم بسڕەوە",
+    "removeTitle": "ئەم ڕاپۆرتە بسڕدرێتەوە؟",
+    "removeBody": "شوفێرەکانی تر چیتر نایبینن.",
+    "removed": "ڕاپۆرتەکە سڕایەوە",
+    "mine": "ڕاپۆرتی تۆ",
+    "confirmed": "پشتڕاستکراوە {{n}}",
+    "denied": "نەماوە {{n}}",
+    "thanksCount": "سوپاس {{n}}",
+    "votedStill": "گوتت هێشتا ماوە",
+    "votedNot": "گوتت نەماوە",
+    "close": "داخستن"
+  },
+  "level": {
+    "newcomer": "تازە",
+    "scout": "سکاوت",
+    "guide": "ڕێنیشاندەر",
+    "navigator": "ڕێبەر",
+    "legend": "ئەفسانە"
+  },
+  "alerts": {
+    "ahead": "{{type}} لە پێشەوە · {{distance}}",
+    "more": "+{{n}}",
+    "a11y": "{{type}} لە پێشەوە لە {{distance}}"
+  },
+  "stillThere": {
+    "title": "{{type}} هێشتا ماوە؟",
+    "yes": "هێشتا ماوە",
+    "no": "نەماوە",
+    "dismiss": "فەرامۆشکردن",
+    "a11y": "ئایا {{type}} هێشتا ماوە؟"
+  },
+  "pin": {
+    "a11y": "{{type}}، {{ago}}"
+  }
+}

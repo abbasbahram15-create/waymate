@@ -1,0 +1,68 @@
+{
+  "title": "Profile",
+  "memberSince": "Member since {{month}} {{year}}",
+  "noRating": "No ratings yet",
+  "reputation": {
+    "title": "Community reputation",
+    "points": "Points: {{points}}",
+    "next": "Next level: {{level}} at {{points}} points",
+    "top": "You’ve reached the top level.",
+    "about": "Earn points when your road reports help others.",
+    "level": {
+      "newcomer": "Newcomer",
+      "scout": "Scout",
+      "guide": "Guide",
+      "navigator": "Navigator",
+      "legend": "Legend"
+    }
+  },
+  "driver": {
+    "title": "Driver mode",
+    "on": "On. Rides shows your trips and requests.",
+    "off": "Off. Switch on to offer seats.",
+    "setup": "Become a driver",
+    "setupHint": "Offer seats on your daily trips",
+    "open": "Set up your car and trips"
+  },
+  "menu": {
+    "places": "Saved places",
+    "settings": "Settings",
+    "safety": "Safety centre",
+    "invite": "Invite friends",
+    "help": "Help and feedback",
+    "about": "About"
+  },
+  "invite": {
+    "message": "I use {{app}} for silent navigation, road reports from people nearby and tomorrow’s taxi rides in Iraq. Try it!"
+  },
+  "help": {
+    "title": "Help and feedback",
+    "q1": "Does Axiaway speak directions?",
+    "a1": "No. Axiaway is silent by design. You get big arrows and distances on screen, and an optional short vibration before turns.",
+    "q2": "How do I book a ride?",
+    "a2": "Open Rides, pick a driver and a trip, then ask for a seat. Once the driver confirms, agree the price in chat.",
+    "q3": "Who sets the price?",
+    "a3": "You and the driver, in chat. Axiaway never handles money, so pay the driver directly.",
+    "q4": "Who can see where I am?",
+    "a4": "Only a rough area, and you can switch it off any time in Settings, Privacy. Your phone number is never shown to other people.",
+    "contact": "Questions or ideas? Write to {{email}}.",
+    "write": "Write to us"
+  },
+  "places": {
+    "title": "Saved places",
+    "home": "Home",
+    "work": "Work",
+    "add": "Add {{label}}",
+    "change": "Change",
+    "remove": "Remove",
+    "empty": "Not set yet",
+    "searchTitle": "Set {{label}}",
+    "searchPlaceholder": "Search for a place",
+    "hint": "Type at least 2 letters.",
+    "noResults": "No places found. Try another spelling.",
+    "offline": "You’re offline, so only well-known places are shown.",
+    "saved": "Saved",
+    "removed": "Removed",
+    "failed": "We couldn’t save that place."
+  }
+}

@@ -1,0 +1,293 @@
+/**
+ * Demo people: the signed-in demo user ("me"), 12 drivers and 10 riders. Names are written the way
+ * each person would type them (Arabic, Kurdish or Latin script) with spellings in the other scripts.
+ * Cars are the common Iraqi taxis from SPEC §5.6; colours are `carColors` keys from the theme.
+ */
+import type { CarColorName } from '@/theme/tokens';
+
+import type { LanguageCode, VerificationStatus } from '../types';
+import type { SystemKey } from './db';
+
+export interface PersonDef {
+  key: string;
+  displayName: string;
+  altNames: Partial<Record<LanguageCode, string>>;
+  languages: LanguageCode[];
+}
+
+export interface DriverDef extends PersonDef {
+  vehicle: { make: string; model: string; color: CarColorName; year: number; seats: number; hasAirConditioning: boolean };
+  verification: VerificationStatus;
+  /** Average received rating, null when nobody rated yet. */
+  rating: number | null;
+  ratingCount: number;
+  completedTrips: number;
+  reliability: number;
+  responseMinutes: number;
+  smokingAllowed: boolean;
+  luggageOk: boolean;
+  bio?: SystemKey;
+  note?: SystemKey;
+  /** Leaves at these local times (morning from home, evening from work). */
+  morning: string;
+  evening: string;
+  /** Drives on Fridays/Saturdays too. */
+  weekends: boolean;
+}
+
+export const ME_DEF: PersonDef = {
+  key: 'me',
+  displayName: 'Noor Hassan',
+  altNames: { ar: 'نور حسن', ckb: 'نوور حەسەن' },
+  languages: ['ar', 'en'],
+};
+
+export const DRIVER_DEFS: readonly DriverDef[] = [
+  {
+    key: 'ahmed',
+    displayName: 'أحمد العبيدي',
+    altNames: { en: 'Ahmed Al-Ubaidi', ckb: 'ئەحمەد عوبەیدی' },
+    languages: ['ar', 'en'],
+    vehicle: { make: 'Kia', model: 'Cerato', color: 'white', year: 2019, seats: 4, hasAirConditioning: true },
+    verification: 'verified',
+    rating: 4.8,
+    ratingCount: 126,
+    completedTrips: 412,
+    reliability: 0.97,
+    responseMinutes: 5,
+    smokingAllowed: false,
+    luggageOk: true,
+    bio: 'demo.bio.commute',
+    note: 'demo.note.quiet',
+    morning: '07:30',
+    evening: '17:00',
+    weekends: false,
+  },
+  {
+    key: 'karwan',
+    displayName: 'کاروان عەزیز',
+    altNames: { en: 'Karwan Aziz', ar: 'كاروان عزيز' },
+    languages: ['ckb', 'ar', 'en'],
+    vehicle: { make: 'Toyota', model: 'Corolla', color: 'silver', year: 2020, seats: 4, hasAirConditioning: true },
+    verification: 'verified',
+    rating: 4.9,
+    ratingCount: 88,
+    completedTrips: 260,
+    reliability: 0.99,
+    responseMinutes: 3,
+    smokingAllowed: false,
+    luggageOk: true,
+    bio: 'demo.bio.student',
+    morning: '07:15',
+    evening: '16:30',
+    weekends: false,
+  },
+  {
+    key: 'mustafa',
+    displayName: 'مصطفى كريم',
+    altNames: { en: 'Mustafa Kareem', ckb: 'مستەفا کەریم' },
+    languages: ['ar'],
+    vehicle: { make: 'Hyundai', model: 'Elantra', color: 'black', year: 2018, seats: 4, hasAirConditioning: true },
+    verification: 'verified',
+    rating: 4.6,
+    ratingCount: 54,
+    completedTrips: 150,
+    reliability: 0.93,
+    responseMinutes: 10,
+    smokingAllowed: false,
+    luggageOk: false,
+    bio: 'demo.bio.downtown',
+    note: 'demo.note.smallBags',
+    morning: '08:00',
+    evening: '18:00',
+    weekends: true,
+  },
+  {
+    key: 'zainab',
+    displayName: 'Zainab Ali',
+    altNames: { ar: 'زينب علي', ckb: 'زەینەب عەلی' },
+    languages: ['en', 'ar'],
+    vehicle: { make: 'Kia', model: 'Rio', color: 'red', year: 2021, seats: 3, hasAirConditioning: true },
+    verification: 'verified',
+    rating: 4.9,
+    ratingCount: 41,
+    completedTrips: 97,
+    reliability: 0.98,
+    responseMinutes: 4,
+    smokingAllowed: false,
+    luggageOk: true,
+    bio: 'demo.bio.family',
+    note: 'demo.note.noFood',
+    morning: '07:45',
+    evening: '16:00',
+    weekends: false,
+  },
+  {
+    key: 'hussein',
+    displayName: 'حسين جبار',
+    altNames: { en: 'Hussein Jabbar', ckb: 'حوسێن جەبار' },
+    languages: ['ar'],
+    vehicle: { make: 'Nissan', model: 'Sunny', color: 'white', year: 2017, seats: 4, hasAirConditioning: true },
+    verification: 'verified',
+    rating: 4.5,
+    ratingCount: 173,
+    completedTrips: 820,
+    reliability: 0.9,
+    responseMinutes: 15,
+    smokingAllowed: true,
+    luggageOk: true,
+    bio: 'demo.bio.taxi',
+    note: 'demo.note.ac',
+    morning: '06:45',
+    evening: '17:30',
+    weekends: true,
+  },
+  {
+    key: 'dilshad',
+    displayName: 'دڵشاد عومەر',
+    altNames: { en: 'Dilshad Omar', ar: 'دلشاد عمر' },
+    languages: ['ckb', 'en'],
+    vehicle: { make: 'Hyundai', model: 'Accent', color: 'blue', year: 2019, seats: 4, hasAirConditioning: true },
+    verification: 'verified',
+    rating: 4.7,
+    ratingCount: 36,
+    completedTrips: 74,
+    reliability: 0.95,
+    responseMinutes: 6,
+    smokingAllowed: false,
+    luggageOk: true,
+    bio: 'demo.bio.commute',
+    morning: '08:15',
+    evening: '17:15',
+    weekends: false,
+  },
+  {
+    key: 'ali',
+    displayName: 'علي حميد',
+    altNames: { en: 'Ali Hameed', ckb: 'عەلی حەمید' },
+    languages: ['ar'],
+    vehicle: { make: 'Toyota', model: 'Camry', color: 'grey', year: 2016, seats: 4, hasAirConditioning: true },
+    verification: 'verified',
+    rating: 4.4,
+    ratingCount: 62,
+    completedTrips: 230,
+    reliability: 0.88,
+    responseMinutes: 12,
+    smokingAllowed: false,
+    luggageOk: true,
+    bio: 'demo.bio.teacher',
+    note: 'demo.note.quiet',
+    morning: '07:00',
+    evening: '15:30',
+    weekends: false,
+  },
+  {
+    key: 'haider',
+    displayName: 'Haider Saad',
+    altNames: { ar: 'حيدر سعد', ckb: 'حەیدەر سەعد' },
+    languages: ['ar', 'en'],
+    vehicle: { make: 'Chevrolet', model: 'Optra', color: 'yellow', year: 2015, seats: 4, hasAirConditioning: false },
+    verification: 'verified',
+    rating: 4.3,
+    ratingCount: 95,
+    completedTrips: 510,
+    reliability: 0.86,
+    responseMinutes: 8,
+    smokingAllowed: false,
+    luggageOk: true,
+    bio: 'demo.bio.taxi',
+    morning: '06:30',
+    evening: '18:30',
+    weekends: true,
+  },
+  {
+    key: 'shilan',
+    displayName: 'شیلان مەحموود',
+    altNames: { en: 'Shilan Mahmoud', ar: 'شيلان محمود' },
+    languages: ['ckb', 'ar', 'en'],
+    vehicle: { make: 'Kia', model: 'Cerato', color: 'beige', year: 2022, seats: 3, hasAirConditioning: true },
+    verification: 'verified',
+    rating: 5,
+    ratingCount: 19,
+    completedTrips: 38,
+    reliability: 1,
+    responseMinutes: 4,
+    smokingAllowed: false,
+    luggageOk: false,
+    bio: 'demo.bio.downtown',
+    note: 'demo.note.noFood',
+    morning: '08:30',
+    evening: '16:45',
+    weekends: false,
+  },
+  {
+    key: 'omar',
+    displayName: 'عمر فيصل',
+    altNames: { en: 'Omar Faisal', ckb: 'عومەر فەیسەڵ' },
+    languages: ['ar', 'en'],
+    vehicle: { make: 'Saipa', model: 'Saba', color: 'white', year: 2014, seats: 4, hasAirConditioning: false },
+    verification: 'verified',
+    rating: 4.2,
+    ratingCount: 140,
+    completedTrips: 690,
+    reliability: 0.87,
+    responseMinutes: 20,
+    smokingAllowed: true,
+    luggageOk: true,
+    bio: 'demo.bio.taxi',
+    morning: '07:00',
+    evening: '19:00',
+    weekends: true,
+  },
+  {
+    key: 'yousif',
+    displayName: 'Yousif Basim',
+    altNames: { ar: 'يوسف باسم', ckb: 'یووسف باسم' },
+    languages: ['en', 'ar'],
+    vehicle: { make: 'Hyundai', model: 'Elantra', color: 'silver', year: 2023, seats: 4, hasAirConditioning: true },
+    verification: 'pending',
+    rating: 4.8,
+    ratingCount: 7,
+    completedTrips: 9,
+    reliability: 0.96,
+    responseMinutes: 7,
+    smokingAllowed: false,
+    luggageOk: true,
+    bio: 'demo.bio.student',
+    morning: '07:50',
+    evening: '15:45',
+    weekends: false,
+  },
+  {
+    key: 'rebwar',
+    displayName: 'ڕێبوار کەمال',
+    altNames: { en: 'Rebwar Kamal', ar: 'ريبوار كمال' },
+    languages: ['ckb', 'ar'],
+    vehicle: { make: 'Toyota', model: 'Corolla', color: 'white', year: 2018, seats: 4, hasAirConditioning: true },
+    verification: 'unverified',
+    rating: null,
+    ratingCount: 0,
+    completedTrips: 0,
+    reliability: 1,
+    responseMinutes: 9,
+    smokingAllowed: false,
+    luggageOk: true,
+    bio: 'demo.bio.family',
+    morning: '08:00',
+    evening: '17:45',
+    weekends: false,
+  },
+];
+
+export const RIDER_DEFS: readonly PersonDef[] = [
+  { key: 'sara', displayName: 'سارة أحمد', altNames: { en: 'Sara Ahmed', ckb: 'سارا ئەحمەد' }, languages: ['ar'] },
+  { key: 'hawre', displayName: 'هاوڕێ عەلی', altNames: { en: 'Hawre Ali', ar: 'هاوري علي' }, languages: ['ckb'] },
+  { key: 'fatima', displayName: 'Fatima Hassan', altNames: { ar: 'فاطمة حسن', ckb: 'فاتیمە حەسەن' }, languages: ['en', 'ar'] },
+  { key: 'rawa', displayName: 'ڕەوا جەلال', altNames: { en: 'Rawa Jalal', ar: 'روا جلال' }, languages: ['ckb', 'en'] },
+  { key: 'maryam', displayName: 'مريم خالد', altNames: { en: 'Maryam Khalid', ckb: 'مەریەم خالید' }, languages: ['ar'] },
+  { key: 'bilal', displayName: 'Bilal Adnan', altNames: { ar: 'بلال عدنان', ckb: 'بیلال عەدنان' }, languages: ['en', 'ar'] },
+  { key: 'lana', displayName: 'لانە شێرزاد', altNames: { en: 'Lana Sherzad', ar: 'لانه شيرزاد' }, languages: ['ckb'] },
+  { key: 'yasir', displayName: 'ياسر هادي', altNames: { en: 'Yasir Hadi', ckb: 'یاسر هادی' }, languages: ['ar'] },
+  { key: 'dunya', displayName: 'دنيا سلام', altNames: { en: 'Dunya Salam', ckb: 'دونیا سەلام' }, languages: ['ar', 'en'] },
+  { key: 'kamal', displayName: 'Kamal Aziz', altNames: { ar: 'كمال عزيز', ckb: 'کەمال عەزیز' }, languages: ['en', 'ckb'] },
+];

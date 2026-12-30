@@ -1,0 +1,38 @@
+AXIAWAY - THE WHOLE PROJECT
+Made on 27 December 2026. Until that day the app was called Waymate.
+
+START HERE
+  1. Unpack this zip. Windows: right-click it, "Extract all". Mac: double-click it.
+  2. Open the folder "documents" and double-click handoff.html. It explains what
+     the app is, what is finished, what is left, and how to go on with it on
+     another computer, with a developer or with an AI assistant.
+
+WHAT IS INSIDE
+  documents/     To read in any web browser. No internet needed.
+                   handoff.html        everything needed to continue
+                   costs.html          what everything costs, in detail
+                   conversation.html   what you asked for and the main answers
+  axiaway/       The project itself: the phone app (iPhone, Android and web),
+                 the server and database (axiaway/backend) and every document
+                 (axiaway/docs).
+  screenshots/   Pictures of the app in English, Arabic and Kurdish.
+
+  A second zip, axiaway-web-demo-2026-12-27.zip, holds a demo you can click
+  through on a computer. You don't need it to continue the project.
+
+TO CONTINUE WITH AN AI ASSISTANT
+  Give it the folder "axiaway" and paste the first message that is ready for
+  you in handoff.html.
+
+TO CONTINUE WITH A DEVELOPER
+  Send them this zip. They start with axiaway/docs/HANDOFF.md.
+
+NOT IN THIS ZIP, ON PURPOSE
+  - The free libraries the app uses (more than 1 GB). The command "npm install"
+    downloads them again.
+  - Passwords and keys. None exist yet. Never put them in this folder.
+  - User data. There are no real users yet, only made-up test data.
+
+KEEP IT SAFE
+  The project is not on GitHub, so this zip is the master copy. Keep it in at
+  least two places, for example Google Drive and a USB stick.

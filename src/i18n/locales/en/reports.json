@@ -1,0 +1,93 @@
+{
+  "sheet": {
+    "title": "Report on the road",
+    "tilesHint": "What do you see?",
+    "subtypeTitle": "More detail (optional)",
+    "noteLabel": "Note (optional)",
+    "notePlaceholder": "Add a short note",
+    "send": "Send",
+    "sending": "Sending…",
+    "a11yTile": "{{type}}",
+    "a11yTileSelected": "{{type}}, selected",
+    "parked": "You can add a note while stopped"
+  },
+  "types": {
+    "traffic": "Traffic",
+    "police": "Police",
+    "accident": "Accident",
+    "hazard": "Hazard",
+    "checkpoint": "Checkpoint",
+    "closure": "Road closed"
+  },
+  "subtypes": {
+    "traffic_moderate": "Moderate",
+    "traffic_heavy": "Heavy",
+    "traffic_standstill": "Standstill",
+    "police_visible": "Visible",
+    "police_hidden": "Hidden",
+    "accident_minor": "Minor",
+    "accident_major": "Major",
+    "hazard_object": "Object on road",
+    "hazard_pothole": "Pothole",
+    "hazard_stopped_vehicle": "Stopped vehicle",
+    "hazard_flood": "Flooding",
+    "hazard_dust": "Dust",
+    "hazard_fog": "Fog",
+    "hazard_construction": "Road works",
+    "checkpoint_normal": "Moving normally",
+    "checkpoint_slow": "Moving slowly",
+    "checkpoint_closed": "Closed",
+    "closure_full": "Fully closed",
+    "closure_lane": "Lane closed"
+  },
+  "toast": {
+    "sent": "Report sent",
+    "undo": "Undo",
+    "undone": "Report removed",
+    "rateLimited": "Please wait a moment",
+    "failed": "Couldn't send the report. Try again."
+  },
+  "detail": {
+    "agoAway": "{{ago}} · {{distance}}",
+    "agoOnly": "{{ago}}",
+    "reportedBy": "Reported by {{alias}}",
+    "level": "{{level}}",
+    "stillThere": "Still there",
+    "notThere": "Not there",
+    "thanks": "Say thanks",
+    "thanked": "Thanked",
+    "remove": "Remove my report",
+    "removeTitle": "Remove this report?",
+    "removeBody": "Other drivers will no longer see it.",
+    "removed": "Report removed",
+    "mine": "Your report",
+    "confirmed": "Confirmed {{n}}",
+    "denied": "Not there {{n}}",
+    "thanksCount": "Thanks {{n}}",
+    "votedStill": "You said it is still there",
+    "votedNot": "You said it is gone",
+    "close": "Close"
+  },
+  "level": {
+    "newcomer": "Newcomer",
+    "scout": "Scout",
+    "guide": "Guide",
+    "navigator": "Navigator",
+    "legend": "Legend"
+  },
+  "alerts": {
+    "ahead": "{{type}} ahead · {{distance}}",
+    "more": "+{{n}}",
+    "a11y": "{{type}} ahead in {{distance}}"
+  },
+  "stillThere": {
+    "title": "{{type}} still there?",
+    "yes": "Still there",
+    "no": "Not there",
+    "dismiss": "Dismiss",
+    "a11y": "Is the {{type}} still there?"
+  },
+  "pin": {
+    "a11y": "{{type}}, {{ago}}"
+  }
+}

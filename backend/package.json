@@ -1,0 +1,27 @@
+{
+  "name": "axiaway-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Axiaway API server: the real implementation of src/services/contracts.ts (Postgres + PostGIS).",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "db:local": "bash scripts/dev-db.sh",
+    "migrate": "tsx scripts/migrate.ts",
+    "dev": "tsx watch src/node/main.ts",
+    "start": "tsx src/node/main.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "lint": "cd .. && eslint backend/src backend/test backend/scripts backend/vitest.config.ts"
+  },
+  "dependencies": {
+    "postgres": "^4.3.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.16",
+    "vitest": "^5.1.2"
+  }
+}

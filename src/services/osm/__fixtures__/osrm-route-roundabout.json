@@ -1,0 +1,433 @@
+{
+ "code": "Ok",
+ "routes": [
+  {
+   "legs": [
+    {
+     "steps": [
+      {
+       "intersections": [
+        {
+         "out": 0,
+         "entry": [
+          true
+         ],
+         "bearings": [
+          96
+         ],
+         "location": [
+          44.392401,
+          35.472877
+         ]
+        }
+       ],
+       "driving_side": "right",
+       "geometry": {
+        "coordinates": [
+         [
+          44.392401,
+          35.472877
+         ],
+         [
+          44.393322,
+          35.472793
+         ]
+        ],
+        "type": "LineString"
+       },
+       "maneuver": {
+        "bearing_after": 96,
+        "bearing_before": 0,
+        "location": [
+         44.392401,
+         35.472877
+        ],
+        "type": "depart"
+       },
+       "name": "جسر خبات - پردی خەبات",
+       "mode": "driving",
+       "weight": 9.5,
+       "duration": 9.5,
+       "distance": 84.1
+      },
+      {
+       "intersections": [
+        {
+         "out": 0,
+         "in": 1,
+         "entry": [
+          true,
+          false
+         ],
+         "bearings": [
+          90,
+          270
+         ],
+         "location": [
+          44.393322,
+          35.472793
+         ]
+        }
+       ],
+       "driving_side": "right",
+       "geometry": {
+        "coordinates": [
+         [
+          44.393322,
+          35.472793
+         ],
+         [
+          44.393593,
+          35.472768
+         ],
+         [
+          44.394508,
+          35.472686
+         ]
+        ],
+        "type": "LineString"
+       },
+       "maneuver": {
+        "bearing_after": 95,
+        "bearing_before": 95,
+        "location": [
+         44.393322,
+         35.472793
+        ],
+        "modifier": "straight",
+        "type": "new name"
+       },
+       "name": "جسر الطبقجلي",
+       "mode": "driving",
+       "weight": 6,
+       "duration": 6,
+       "distance": 108.3
+      },
+      {
+       "intersections": [
+        {
+         "out": 0,
+         "in": 1,
+         "entry": [
+          true,
+          false,
+          false
+         ],
+         "bearings": [
+          120,
+          270,
+          315
+         ],
+         "location": [
+          44.394508,
+          35.472686
+         ]
+        },
+        {
+         "out": 0,
+         "in": 2,
+         "entry": [
+          true,
+          true,
+          false
+         ],
+         "bearings": [
+          75,
+          195,
+          270
+         ],
+         "location": [
+          44.394625,
+          35.472665
+         ]
+        }
+       ],
+       "driving_side": "right",
+       "geometry": {
+        "coordinates": [
+         [
+          44.394508,
+          35.472686
+         ],
+         [
+          44.394544,
+          35.472671
+         ],
+         [
+          44.394584,
+          35.472664
+         ],
+         [
+          44.394625,
+          35.472665
+         ],
+         [
+          44.394662,
+          35.472675
+         ]
+        ],
+        "type": "LineString"
+       },
+       "maneuver": {
+        "exit": 2,
+        "bearing_after": 119,
+        "bearing_before": 95,
+        "location": [
+         44.394508,
+         35.472686
+        ],
+        "modifier": "slight right",
+        "type": "roundabout"
+       },
+       "name": "شارع إمام قاسم",
+       "mode": "driving",
+       "weight": 0.8,
+       "duration": 0.8,
+       "distance": 14.6
+      },
+      {
+       "intersections": [
+        {
+         "out": 1,
+         "in": 2,
+         "entry": [
+          true,
+          true,
+          false
+         ],
+         "bearings": [
+          60,
+          90,
+          255
+         ],
+         "location": [
+          44.394662,
+          35.472675
+         ]
+        },
+        {
+         "out": 0,
+         "in": 2,
+         "entry": [
+          true,
+          false,
+          false
+         ],
+         "bearings": [
+          90,
+          240,
+          270
+         ],
+         "location": [
+          44.395103,
+          35.472683
+         ]
+        }
+       ],
+       "driving_side": "right",
+       "geometry": {
+        "coordinates": [
+         [
+          44.394662,
+          35.472675
+         ],
+         [
+          44.395103,
+          35.472683
+         ],
+         [
+          44.395117,
+          35.472683
+         ],
+         [
+          44.395258,
+          35.472678
+         ],
+         [
+          44.396757,
+          35.472513
+         ],
+         [
+          44.397096,
+          35.472475
+         ],
+         [
+          44.397577,
+          35.472433
+         ],
+         [
+          44.398242,
+          35.472431
+         ],
+         [
+          44.3987,
+          35.472429
+         ]
+        ],
+        "type": "LineString"
+       },
+       "maneuver": {
+        "exit": 2,
+        "bearing_after": 88,
+        "bearing_before": 70,
+        "location": [
+         44.394662,
+         35.472675
+        ],
+        "modifier": "straight",
+        "type": "exit roundabout"
+       },
+       "name": "شارع إمام قاسم",
+       "mode": "driving",
+       "weight": 33.2,
+       "duration": 33.2,
+       "distance": 368.3
+      },
+      {
+       "intersections": [
+        {
+         "in": 0,
+         "entry": [
+          true
+         ],
+         "bearings": [
+          270
+         ],
+         "location": [
+          44.3987,
+          35.472429
+         ]
+        }
+       ],
+       "driving_side": "right",
+       "geometry": {
+        "coordinates": [
+         [
+          44.3987,
+          35.472429
+         ],
+         [
+          44.3987,
+          35.472429
+         ]
+        ],
+        "type": "LineString"
+       },
+       "maneuver": {
+        "bearing_after": 0,
+        "bearing_before": 90,
+        "location": [
+         44.3987,
+         35.472429
+        ],
+        "type": "arrive"
+       },
+       "name": "شارع إمام قاسم",
+       "mode": "driving",
+       "weight": 0,
+       "duration": 0,
+       "distance": 0
+      }
+     ],
+     "weight": 49.5,
+     "summary": "جسر خبات - پردی خەبات, شارع إمام قاسم",
+     "duration": 49.5,
+     "distance": 575.3
+    }
+   ],
+   "weight_name": "routability",
+   "geometry": {
+    "coordinates": [
+     [
+      44.392401,
+      35.472877
+     ],
+     [
+      44.393322,
+      35.472793
+     ],
+     [
+      44.393593,
+      35.472768
+     ],
+     [
+      44.394508,
+      35.472686
+     ],
+     [
+      44.394544,
+      35.472671
+     ],
+     [
+      44.394584,
+      35.472664
+     ],
+     [
+      44.394625,
+      35.472665
+     ],
+     [
+      44.394662,
+      35.472675
+     ],
+     [
+      44.395103,
+      35.472683
+     ],
+     [
+      44.395117,
+      35.472683
+     ],
+     [
+      44.395258,
+      35.472678
+     ],
+     [
+      44.396757,
+      35.472513
+     ],
+     [
+      44.397096,
+      35.472475
+     ],
+     [
+      44.397577,
+      35.472433
+     ],
+     [
+      44.398242,
+      35.472431
+     ],
+     [
+      44.3987,
+      35.472429
+     ]
+    ],
+    "type": "LineString"
+   },
+   "weight": 49.5,
+   "duration": 49.5,
+   "distance": 575.3
+  }
+ ],
+ "waypoints": [
+  {
+   "hint": "7_fyg____39eAAAAvQAAAAAAAAAAAAAAshqnQhI2qEIAAAAAAAAAAF4AAAC9AAAAAAAAAAAAAAD3HgAA0V-lAu1FHQLQX6UC5kUdAgAADwYAAAAA",
+   "location": [
+    44.392401,
+    35.472877
+   ],
+   "name": "جسر خبات - پردی خەبات",
+   "distance": 0.7819299963
+  },
+  {
+   "hint": "sVoqh____38lAAAASgAAAHoAAAAAAAAAJUUmQhQXJEKSTwdDAAAAACUAAABKAAAAegAAAAAAAAD3HgAAbHilAi1EHQJseKUCLkQdAgYArwUAAAAA",
+   "location": [
+    44.3987,
+    35.472429
+   ],
+   "name": "شارع إمام قاسم",
+   "distance": 0.1109492992
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+  "CFBundleDisplayName": "Axiaway",
+  "NSLocationWhenInUseUsageDescription": "Axiaway uses your location to show the map around you, guide you turn by turn and find taxi drivers near you.",
+  "NSPhotoLibraryUsageDescription": "Axiaway uses your photos so you can add a profile picture and driver documents.",
+  "NSCameraUsageDescription": "Axiaway uses the camera so you can photograph driver documents."
+}

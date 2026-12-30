@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conversation record</title>
+<style>
+:root { color-scheme: light dark; --bg: #ffffff; --ink: #162033; --soft: #5b6579; --line: #d9dee8; --band: #f3f5fa; --accent: #1f4fd8; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0f1524; --ink: #e9edf6; --soft: #a4aec2; --line: #2c3650; --band: #182138; --accent: #8fb0ff; } }
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 860px; padding: 32px 20px 80px; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Arabic", Arial, sans-serif; }
+h1, h2, h3, h4 { line-height: 1.25; margin: 1.8em 0 0.5em; }
+h1 { font-size: 32px; margin-top: 0; } h2 { font-size: 24px; } h3 { font-size: 19px; } h4 { font-size: 17px; }
+p, ul, ol { margin: 0 0 1em; } li { margin: 0.25em 0; }
+a { color: var(--accent); overflow-wrap: anywhere; }
+table { display: block; overflow-x: auto; border-collapse: collapse; margin: 0 0 1.4em; font-size: 15px; }
+th, td { border: 1px solid var(--line); padding: 7px 10px; text-align: start; vertical-align: top; min-width: 90px; }
+th { background: var(--band); }
+blockquote { margin: 0 0 1.2em; padding: 14px 18px; background: var(--band); border-radius: 10px; }
+blockquote p:last-child { margin: 0; }
+pre { background: var(--band); padding: 14px 16px; border-radius: 10px; overflow-x: auto; font-size: 14px; line-height: 1.5; }
+code { font-family: ui-monospace, Consolas, Menlo, monospace; font-size: 0.92em; overflow-wrap: anywhere; }
+pre code { overflow-wrap: normal; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 2em 0; }
+</style>
+</head>
+<body>
+<h1 id="conversation-record">Conversation record</h1>
+<p>What the founder asked for and the main replies, copied from the conversation in which the app was built (5 to 27 December 2026).</p>
+<ul>
+<li>The app was called <strong>Waymate</strong> until 27 December 2026, so older messages use that name. It is now <strong>Axiaway</strong>.</li>
+<li>Older replies describe how things stood on that day. The current state is in <code>axiaway/docs/HANDOFF.md</code>.</li>
+<li>Left out: progress notes sent while the work was running, "please continue" messages, and technical output.</li>
+</ul>
+<hr />
+<h2 id="founder-5-december-2026">Founder, 5 December 2026</h2>
+<blockquote>
+<p>I want to make a app like waze but i have some ideas that is different from the original waze app i want the same things as waz but without the talking just showing the way and connecting with others that have the app and knowing where there is a traffic jam or something like that just like waze but the different is what i want a part that taxi drivers and normal people find each other the driver sets his home location or work location and the user can see who is close to him so maybe 3 4 users chat with him and book him for the next day its better like that so that they don't get out of the house empty handed the drivers and the users can get a cheaper and faster ride like that do you have any questions if not start making the app and when every thing is done we will do the data base and server and this thinks just tell me how much will something like this cost as you work on making the app and also make the app secure very good looking smooth and user friendly any questions?</p>
+</blockquote>
+<hr />
+<h2 id="founders-answers-to-questions-5-december-2026">Founder's answers to questions, 5 December 2026</h2>
+<ul>
+<li><strong>Which city/country will you launch in first, and which language(s) should the app be in?</strong> Iraq all is better</li>
+<li><strong>How should riders pay for booked taxi rides at first?</strong> They aggreed on it we don't intervene</li>
+<li><strong>How should the price of a shared ride be set?</strong> Agreed in chat</li>
+<li><strong>What should the app be called?</strong> Suggest more names</li>
+</ul>
+<hr />
+<h2 id="claude-5-december-2026">Claude, 5 December 2026</h2>
+<p>You asked how much this will cost, so here is the estimate now. The full report is the file above. It was researched and fact-checked today. All prices are in US dollars, and 1 dollar is about 1,520 IQD.</p>
+<p><strong>One-time costs</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>What</th>
+<th>Cost</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Launch basics: Apple account ($99 a year), Google Play ($25 once), company registration, a lawyer, domain</td>
+<td>about <strong>$1,400 – $6,400</strong></td>
+</tr>
+<tr class="even">
+<td>Finishing the real server and database: me plus a part-time Iraqi developer</td>
+<td>about <strong>$1,500 – $7,000</strong></td>
+</tr>
+<tr class="odd">
+<td>Finishing it with a freelancer or an Iraqi agency instead</td>
+<td>about $2,500 – $31,000</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Monthly costs</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th>1,000 users</th>
+<th>10,000 users</th>
+<th>100,000 users</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Technology (server, maps, login codes)</td>
+<td>$50 – $135</td>
+<td>$200 – $920</td>
+<td>$1,750 – $7,450</td>
+</tr>
+<tr class="even">
+<td>People and ads (your choice)</td>
+<td>$550 – $2,550</td>
+<td>$2,700 – $9,800</td>
+<td>$13,000 – $56,000</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Why the technology is cheap</strong></p>
+<ul>
+<li>The map on the phone is free.</li>
+<li>We run our own server for routes and search, for about $7–$48 a month.</li>
+<li>Login codes go by WhatsApp first. A code costs about $0.008 that way, compared with up to $0.55 for an SMS. I've built the app to work this way.</li>
+<li>The app never handles money, so Apple and Google take nothing from rides.</li>
+</ul>
+<p><strong>Start on these early</strong></p>
+<ol type="1">
+<li><strong>A dollar card in your name.</strong> It must work for online payments. Google does not accept prepaid cards.</li>
+<li><strong>A Google billing account.</strong> Iraq is reportedly not on Google's sign-up list, so you may need a company or a card from another country.</li>
+<li><strong>A company.</strong> Registering in the Kurdistan Region is the cheapest and fastest.</li>
+<li><strong>A lawyer</strong>, for about $300–$1,500, to check:
+<ul>
+<li>the CMC licence (startups with up to 5,000 users can ask for an exemption);</li>
+<li>whether "police" and "checkpoint" reports are allowed. I added a switch that removes them with one change if the lawyer says no.</li>
+</ul></li>
+</ol>
+<p>I put Iraq's emergency numbers into the app's SOS screen:</p>
+<ul>
+<li><strong>Federal Iraq:</strong> 911 first, then 122 ambulance and 115 civil defence.</li>
+<li><strong>Kurdistan Region:</strong> 104 police first, then 122, 115 and 119.</li>
+</ul>
+<p>The app is still being built. The design kit, the demo data and the map are in progress now, and I'll send screenshots when the screens are ready.</p>
+<hr />
+<h2 id="founder-14-december-2026">Founder, 14 December 2026</h2>
+<blockquote>
+<p>resume but use accordingly like use other models when needed but not fable 5.2 i want to use less usage</p>
+</blockquote>
+<hr />
+<h2 id="claude-14-december-2026">Claude, 14 December 2026</h2>
+<p>Waymate is finished: every screen is built, reviewed and polished. It still runs on demo data inside the app, because real users need the database and server, which is the next step. As you asked, all the helper work after the restart ran on the cheaper Sonnet model, not Fable.</p>
+<p><strong>What's in the app</strong> (38 screens; English, Arabic and Kurdish; light and dark mode)</p>
+<ul>
+<li><strong>Silent navigation:</strong> search, route preview and turn-by-turn directions with big arrows and lanes. It also shows your speed, reroutes and tells you when you arrive. There is no voice and no sound.</li>
+<li><strong>Community:</strong> you see other Waymate users on the map. You can report traffic jams, accidents, hazards, police, checkpoints and road closures, and others confirm if a report is "still there". Alerts pop up ahead of you while you drive.</li>
+<li><strong>Rides for tomorrow:</strong>
+<ul>
+<li>Drivers set their home and work areas and post their trips.</li>
+<li>Riders see drivers near them, book a seat and chat with the driver.</li>
+<li>The price is agreed with an offer card in the chat, and the app never touches money.</li>
+<li>Several riders can book the same driver's trip.</li>
+</ul></li>
+<li><strong>Sign-up and safety:</strong>
+<ul>
+<li>Login code by WhatsApp, or SMS if WhatsApp fails.</li>
+<li>Profile, settings, block and report.</li>
+<li>A safety centre with Iraq's emergency numbers; the Kurdistan Region has its own set.</li>
+<li>Trusted contacts and "share my trip".</li>
+</ul></li>
+</ul>
+<p><strong>Security and privacy:</strong></p>
+<ul>
+<li>Exact homes and workplaces are never shown, only an approximate area.</li>
+<li>Phone numbers stay hidden.</li>
+<li>The car plate appears only after a booking is confirmed.</li>
+<li>Links in chat need a confirmation before they open.</li>
+<li>It is designed for internet cuts like exam days: saved information stays on screen, and unsent messages wait with "Tap to retry".</li>
+</ul>
+<p><strong>Checks:</strong> all 859 automatic tests pass. Four separate reviews covered design, language, security, and a walk through everything in your request. Together they found 38 issues, and nearly all are fixed.</p>
+<p><strong>Files I sent you</strong></p>
+<ul>
+<li>3 overview images of the screens.</li>
+<li><code>waymate-source.zip</code>: the complete code. <strong>Please download it now.</strong> This workspace is temporary and will be deleted after a while.</li>
+<li><code>waymate-screenshots.zip</code>: 41 full-size screenshots.</li>
+<li><code>BACKEND_PLAN.md</code>: the plan for the database and server.</li>
+</ul>
+<p><strong>Before launch</strong></p>
+<ul>
+<li><strong>Test on real phones:</strong> vibration, maps, notifications and the camera can only be checked on a phone, so I haven't been able to test them. Making a test version needs a free Expo account.</li>
+<li><strong>Native speaker:</strong> someone fluent should read the Arabic and Kurdish text once, especially the safety screen.</li>
+<li><strong>Lawyer:</strong> ask whether police and checkpoint reports are allowed. They can be turned off with one small change if needed.</li>
+<li><strong>Database and server:</strong> the plan estimates 150–250 developer hours. That is a bit more than the 100–200 hours in the earlier cost sheet, so budget for the upper half of those ranges.</li>
+</ul>
+<p><strong>Name ideas.</strong> Each one needs a trademark and app store check before you choose it:</p>
+<ul>
+<li>Masar (مسار, "route")</li>
+<li>Darb (درب, "the way")</li>
+<li>Rafiq (رفيق, "companion")</li>
+<li>Hawrê (هاوڕێ, Kurdish for "fellow traveller")</li>
+<li>Mishwar (مشوار, "a trip")</li>
+</ul>
+<p>Should I put a private web preview of Waymate online, so you can try it in your phone's browser?</p>
+<hr />
+<h2 id="founder-14-december-2026-1">Founder, 14 December 2026</h2>
+<blockquote>
+<p>what is left ? does it work in carplay if i have it on my phone?</p>
+</blockquote>
+<hr />
+<h2 id="claude-14-december-2026-1">Claude, 14 December 2026</h2>
+<p><strong>What's left before launch</strong></p>
+<ol type="1">
+<li><strong>Things only you can do:</strong>
+<ul>
+<li>Choose the name and check that it's free as a trademark.</li>
+<li>Open the accounts: Apple Developer ($99 a year), Google Play ($25 once), a free Expo account, and a WhatsApp Business or SMS provider for the login codes.</li>
+<li>Ask a lawyer about police and checkpoint reports, the privacy policy and the terms of use.</li>
+<li>Have native speakers proofread the Arabic and Kurdish text.</li>
+</ul></li>
+<li><strong>The server and database.</strong> This is the biggest piece, about 150–250 developer hours. It covers real accounts and login codes, live chat, bookings, reports, notifications, and a small admin panel to verify drivers and handle complaints.</li>
+<li><strong>Paid map services.</strong> The app now uses free public OpenStreetMap servers, which don't allow traffic from a real app. Before launch it has to switch to a paid map, route and search provider; the cost is in your cost sheet.</li>
+<li><strong>Real-phone testing.</strong> Make test versions for iPhone and Android, then do real drives in Baghdad and Erbil. These check GPS accuracy, rerouting, battery use and internet cuts.</li>
+<li><strong>Store launch.</strong> Prepare the app icon, store screenshots and store texts in all 3 languages, then pass Apple's and Google's reviews.</li>
+<li><strong>A pilot with real drivers and riders.</strong> Fix what they find, then launch.</li>
+</ol>
+<p><strong>CarPlay: not yet.</strong> Waymate works on the phone screen, for example with the phone in a holder. When your iPhone is connected to CarPlay, Waymate won't appear on the car's screen. Adding it means:</p>
+<ul>
+<li><strong>Apple's permission.</strong> Navigation apps need a special CarPlay permission that you request from Apple with your developer account. Developers report waiting weeks for an answer, so request it as soon as you have the account.</li>
+<li><strong>What the car screen would show:</strong> the map, the route, turn arrows, distance, arrival time and a big Report button. Rides and chat stay on the phone. Apple doesn't let a navigation app add messaging on the car screen, and it's safer that way.</li>
+<li><strong>Android Auto,</strong> the same feature for Android phones, would be built in the same step. Google requires the app to accept voice commands like "navigate to…" through Google Assistant, but the app itself still never talks.</li>
+<li><strong>Effort:</strong> roughly 80–140 developer hours for both. At the local rates in your cost sheet that is about $800–$3,500 (my estimate). Testing needs a Mac with Xcode's CarPlay simulator, and a car or car screen unit that supports CarPlay and Android Auto.</li>
+<li><strong>When:</strong> I'd add it after the server and the phone pilot.</li>
+</ul>
+<p>What would you like next: the private web preview to try the app now, starting the server and database, or adding CarPlay and Android Auto to the plan?</p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://developer.apple.com/documentation/carplay/requesting-carplay-entitlements.md">Apple: Requesting CarPlay entitlements</a></li>
+<li><a href="https://developer.apple.com/carplay/documentation/CarPlay-Navigation-App-Programming-Guide.pdf">Apple: CarPlay Navigation App Programming Guide</a></li>
+<li><a href="https://developer.apple.com/forums/thread/860940">Apple forums: Navigation entitlement request waiting times</a></li>
+<li><a href="https://developer.android.com/docs/quality-guidelines/car-app-quality">Android: Car app quality guidelines</a></li>
+<li><a href="https://developer.android.com/training/cars/apps/navigation">Android: Build a navigation app</a></li>
+<li><a href="https://www.github.com/birkir/react-native-carplay">react-native-carplay (CarPlay and Android Auto for React Native)</a></li>
+</ul>
+<hr />
+<h2 id="founder-14-december-2026-2">Founder, 14 December 2026</h2>
+<blockquote>
+<p>show me the web preview so i can try it</p>
+</blockquote>
+<hr />
+<h2 id="claude-14-december-2026-2">Claude, 14 December 2026</h2>
+<p>I've published the Waymate preview as a private page that only you can open. It's a clickable copy of the app with demo data: <a href="https://claude.ai/artifact/KKjRZCwrAfrRsJxg5ihNRK">https://claude.ai/artifact/KKjRZCwrAfrRsJxg5ihNRK</a></p>
+<p><strong>How to try it</strong></p>
+<ol type="1">
+<li>Open the link while signed in to claude.ai; it works on a phone too. The first load takes a few seconds.</li>
+<li>Choose a language, tap Skip, then enter any Iraqi number (for example 770 123 4567) and tap Send code. Tap <strong>Fill</strong> on the demo banner, enter a name, choose Rider or Driver, then tap <strong>Not now</strong> on the permissions screen.</li>
+<li>Things to try:
+<ul>
+<li><strong>Drive:</strong> tap "Where to?" and search for <em>Mansour Mall</em>, <em>Baghdad Airport</em> or <em>Zayouna</em>. Then tap <strong>Demo drive</strong> to watch the turn arrows follow real streets. Tap <strong>Report</strong> to add a traffic jam or an accident.</li>
+<li><strong>Rides:</strong> see drivers near you, open a driver's profile and book a seat for tomorrow.</li>
+<li><strong>Inbox:</strong> chat with a driver. The price is agreed in the chat, as you wanted.</li>
+<li><strong>Profile:</strong> switch to Arabic or Kurdish, or turn on dark mode.</li>
+</ul></li>
+</ol>
+<p><strong>Limits of the preview</strong></p>
+<ul>
+<li>Location doesn't work inside the page, so it always starts in central Baghdad.</li>
+<li>Detailed street maps cover Baghdad only; elsewhere in Iraq you'll see only the main roads.</li>
+<li>Route search is blocked inside the page, so I saved routes along real roads from the starting point to 32 well-known Baghdad places. Any other trip shows a straight line with a rough time.</li>
+<li>The search list is limited to those well-known places.</li>
+<li>Everything is demo data: no real people, no SMS, and nothing is sent anywhere.</li>
+</ul>
+<p>I also made one small change to the app itself so the web map can load map files that ship with the app. All 861 tests pass.</p>
+<p>Once you've tried it, tell me what you'd like changed.</p>
+<hr />
+<h2 id="founder-14-december-2026-3">Founder, 14 December 2026</h2>
+<blockquote>
+<p>now start the database and server part</p>
+</blockquote>
+<hr />
+<h2 id="claude-15-december-2026">Claude, 15 December 2026</h2>
+<p>The database and server are built and pass all their tests. They aren't online yet, because that needs accounts in your name.</p>
+<p><strong>What's built</strong></p>
+<ul>
+<li><strong>The database</strong> stores accounts, profiles, driver details, trips, bookings, chats, road reports, ratings and blocks. It has map support for "who is near me".</li>
+<li><strong>The server</strong> is the program the app talks to. It handles:
+<ul>
+<li>Signing in with a code.</li>
+<li>Profiles and photos.</li>
+<li>Traffic reports and people nearby.</li>
+<li>Drivers posting trips, riders booking them, and the group chat.</li>
+<li>The driver's position during a trip.</li>
+<li>A clean-up job that runs every 10 minutes. It closes trips that were never finished and deletes old data.</li>
+</ul></li>
+<li><strong>The app</strong> works with the real server by changing one setting. Without it, it keeps using the demo data, so your web preview works as before.</li>
+</ul>
+<p><strong>Security and privacy</strong> Two independent reviews of the server found real problems, and all of them are fixed. For example:</p>
+<ul>
+<li>Blocking someone through a road report no longer reveals who wrote the report.</li>
+<li>Riders' real identities are hidden from people who aren't on the trip.</li>
+<li>Wrong login codes can't be guessed endlessly.</li>
+<li>Location and other hidden data are removed from profile photos.</li>
+<li>Deleting an account really removes the person's traces.</li>
+<li>Trips that are never finished are closed automatically.</li>
+</ul>
+<p>The last round of fixes didn't get its own independent review, because the usage limit was hit at that moment. I checked its most delicate parts myself and they look correct.</p>
+<p><strong>Tests:</strong> all of them pass. The server's 396 tests passed three runs in a row, and the app's 924 tests pass as well.</p>
+<p><strong>What going live needs from you</strong> (nothing has been created yet):</p>
+<ol type="1">
+<li><strong>A database account:</strong> Supabase in Frankfurt. It's free while testing, then $25 a month.</li>
+<li><strong>A small rented server</strong> for the server program. At first it can share the route server, so it costs $0–12 a month.</li>
+<li><strong>A domain name</strong>, about $11 a year, so the app has an address like <code>api.yourname.com</code>.</li>
+<li><strong>A WhatsApp/SMS company</strong> for login codes. The limits against abuse are built; only the actual sending needs connecting.</li>
+<li><strong>Private storage for driver documents.</strong> Supabase includes this.</li>
+</ol>
+<p><strong>Still not built:</strong> notifications when the app is closed, the admin panel for checking drivers and handling complaints, and the route and search servers.</p>
+<p><strong>Costs:</strong> I updated <code>docs/COSTS.md</code> to match the server as built.</p>
+<ul>
+<li><strong>Running costs:</strong> the pilot stays about <strong>$600–$2,700 a month</strong> in total, and only <strong>$50–$140</strong> of that is technology.</li>
+<li><strong>Finishing the app:</strong> it now drops to about <strong>$1,200–$5,300</strong> with Claude and a part-time developer, because the server is done.</li>
+<li><strong>Launch basics:</strong> about <strong>$1,400–$6,400</strong>, unchanged. That's the company, store accounts, lawyer and domain.</li>
+</ul>
+<p>How to run and launch the server is in <code>backend/README.md</code>.</p>
+<p>Do you want me to create a free Supabase test project in Frankfurt in your Supabase account, load the database into it, and connect a test version of the app to it?</p>
+<hr />
+<h2 id="founder-15-december-2026">Founder, 15 December 2026</h2>
+<blockquote>
+<p>give me in detail what is the costs for</p>
+</blockquote>
+<hr />
+<h2 id="claude-15-december-2026-1">Claude, 15 December 2026</h2>
+<p>Here is each cost and what it pays for. All prices are in US dollars, at about 1,520 IQD to $1. Most are estimates, so check them again before you pay. Sizes: <strong>pilot</strong> is about 1,000 users a month (1–2 cities), <strong>growth</strong> about 10,000, and <strong>big</strong> about 100,000 (all of Iraq).</p>
+<h4 id="1-putting-the-server-online-the-accounts-i-listed">1. Putting the server online (the accounts I listed)</h4>
+<table>
+<thead>
+<tr class="header">
+<th>What</th>
+<th>Cost</th>
+<th>What it pays for</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Database</strong> (Supabase, in Frankfurt, Germany)</td>
+<td><strong>Free</strong> while testing, then <strong>$25 a month</strong> at launch (about 38,000 IQD)</td>
+<td>Stores everything: accounts, trips, bookings, chats, reports, photos and driver documents. The paid plan adds daily backups, and it never pauses.</td>
+</tr>
+<tr class="even">
+<td><strong>Rented computer</strong> (DigitalOcean or Hetzner, in Germany)</td>
+<td><strong>$7–$60 a month</strong></td>
+<td>Runs our server program, the route finder and the place search, all on one computer at first.</td>
+</tr>
+<tr class="odd">
+<td><strong>Domain name</strong> (.com)</td>
+<td><strong>About $11 a year</strong></td>
+<td>Gives the app a fixed address like <code>api.yourname.com</code>, plus your website, privacy page and email.</td>
+</tr>
+<tr class="even">
+<td><strong>Login codes</strong></td>
+<td><strong>$8–$22 a month</strong> at pilot</td>
+<td>The 6-digit sign-in code. By WhatsApp it costs about $0.008 (Meta) or 25 IQD (OTPIQ). By SMS through Iraqi companies it costs 80–365 IQD. That is about 500 codes a month at pilot size.</td>
+</tr>
+<tr class="odd">
+<td><strong>Driver document storage</strong></td>
+<td>$0</td>
+<td>Included in the Supabase plan.</td>
+</tr>
+<tr class="even">
+<td><strong>Backup copy</strong> (Cloudflare R2)</td>
+<td>$0</td>
+<td>A weekly copy of all data outside Supabase, free at this size.</td>
+</tr>
+<tr class="odd">
+<td><strong>Clean-up timer</strong></td>
+<td>$0</td>
+<td>Runs the clean-up every 10 minutes, on the same rented computer.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Together: about $40–$115 a month at the start.</strong></p>
+<h4 id="2-one-time-costs-to-launch-about-14006400-2197-million-iqd">2. One-time costs to launch: about $1,400–$6,400 (2.1–9.7 million IQD)</h4>
+<table>
+<thead>
+<tr class="header">
+<th>What</th>
+<th>Cost</th>
+<th>What it pays for</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Apple developer account</td>
+<td>$99 a year</td>
+<td>Publishing on iPhone, letting testers try it, and iPhone notifications.</td>
+</tr>
+<tr class="even">
+<td>Google Play account</td>
+<td>$25 once</td>
+<td>Publishing on Android (most phones in Iraq).</td>
+</tr>
+<tr class="odd">
+<td>D-U-N-S number</td>
+<td>$0</td>
+<td>A free company ID that Apple and Google ask for. It can take up to 30 days. Never pay a middleman for it.</td>
+</tr>
+<tr class="even">
+<td>Company registration</td>
+<td>$1,000–$3,000</td>
+<td>Needed for company store accounts. In the Kurdistan Region the fees are about $50 and it takes 2–4 weeks. In federal Iraq the fees are $330–$990, plus about $1,500 for a lawyer or agent. This includes the 1,000,000 IQD (about $660) starting money a company must have, which stays the company's money.</td>
+</tr>
+<tr class="odd">
+<td>Lawyer</td>
+<td>$300–$1,500</td>
+<td>Licences, the CMC rules (Iraq's telecom regulator), and checking your terms. Ask for a fixed price.</td>
+</tr>
+<tr class="even">
+<td>Terms of service and privacy policy</td>
+<td>$0–$300</td>
+<td>Required by Apple, Google and the CMC.</td>
+</tr>
+<tr class="odd">
+<td>Domain (.com)</td>
+<td>$11 a year</td>
+<td>As above.</td>
+</tr>
+<tr class="even">
+<td>.iq domain (optional)</td>
+<td>about 60,000 IQD a year</td>
+<td>A local name. Buy it from an Iraqi reseller.</td>
+</tr>
+<tr class="odd">
+<td>SMS sender name "Waymate"</td>
+<td>$0</td>
+<td>Asiacell blocks unregistered sender names. Registration takes 5–10 working days.</td>
+</tr>
+<tr class="even">
+<td>Test phones</td>
+<td>$0–$600</td>
+<td>One cheap Android phone and one used iPhone, if you don't have them.</td>
+</tr>
+<tr class="odd">
+<td>Mac computer</td>
+<td>$0</td>
+<td>Not needed: the iPhone app is built in the cloud.</td>
+</tr>
+<tr class="even">
+<td>Logo and store pictures (optional)</td>
+<td>$0–$500</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Native speakers check the Arabic and Kurdish texts (optional)</td>
+<td>$0–$300</td>
+<td>Our translations are drafts.</td>
+</tr>
+</tbody>
+</table>
+<h4 id="3-finishing-the-app-one-time-about-12005100-1878-million-iqd">3. Finishing the app (one time): about $1,200–$5,100 (1.8–7.8 million IQD)</h4>
+<p>This is with Claude writing the code and a part-time developer in Iraq at $10–$25 an hour. The per-item hours below are my own estimate.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Work left</th>
+<th>Hours</th>
+<th>Cost</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Put the server online and set up the accounts</td>
+<td>10–20</td>
+<td>$100–$500</td>
+</tr>
+<tr class="even">
+<td>Connect WhatsApp and SMS login codes</td>
+<td>5–8</td>
+<td>$50–$200</td>
+</tr>
+<tr class="odd">
+<td>Notifications when the app is closed</td>
+<td>8–14</td>
+<td>$80–$350</td>
+</tr>
+<tr class="even">
+<td>Route and search server with Iraq map data</td>
+<td>12–20</td>
+<td>$120–$500</td>
+</tr>
+<tr class="odd">
+<td>Admin panel (check drivers, complaints, remove bad users)</td>
+<td>20–30</td>
+<td>$200–$750</td>
+</tr>
+<tr class="even">
+<td>Offline care (internet cuts on exam days)</td>
+<td>5–8</td>
+<td>$50–$200</td>
+</tr>
+<tr class="odd">
+<td>Publishing, testing on Asiacell, Zain and Korek phones, load test</td>
+<td>20–30</td>
+<td>$200–$750</td>
+</tr>
+<tr class="even">
+<td>Security check by a senior developer</td>
+<td>10–20 at $40–$60</td>
+<td>$400–$1,200</td>
+</tr>
+<tr class="odd">
+<td>Claude plan for 2–3 months</td>
+<td></td>
+<td>$40–$600</td>
+</tr>
+</tbody>
+</table>
+<p>The top of this range is slightly lower than the $5,300 I said before, because the time is now 2–3 months. Other ways to build it:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Who builds it</th>
+<th>Cost</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Freelancer in Iraq</td>
+<td>$1,500–$7,500</td>
+</tr>
+<tr class="even">
+<td>Freelancer elsewhere in the region (e.g. Egypt)</td>
+<td>$4,000–$12,000</td>
+</tr>
+<tr class="odd">
+<td>Iraqi agency</td>
+<td>$5,000–$19,000</td>
+</tr>
+</tbody>
+</table>
+<h4 id="4-monthly-costs-once-youre-live">4. Monthly costs once you're live</h4>
+<p><strong>Technology</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>What</th>
+<th>What it pays for</th>
+<th>Pilot</th>
+<th>Growth</th>
+<th>Big</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Database</td>
+<td>All the app's data, with backups</td>
+<td>$25–$30</td>
+<td>$30–$85</td>
+<td>$330–$600</td>
+</tr>
+<tr class="even">
+<td>Server program</td>
+<td>Sign-in, privacy rules, answering the app</td>
+<td>$0–$12</td>
+<td>$25–$60</td>
+<td>$110–$400</td>
+</tr>
+<tr class="odd">
+<td>Route finder</td>
+<td>Calculates driving routes</td>
+<td>$7–$48</td>
+<td>$20–$100</td>
+<td>$20–$300</td>
+</tr>
+<tr class="even">
+<td>Place search</td>
+<td>Finds places by name in 3 languages</td>
+<td>$0</td>
+<td>$0</td>
+<td>$0</td>
+</tr>
+<tr class="odd">
+<td>Google search backup (optional)</td>
+<td>Asks Google when we can't find a place, with a limit</td>
+<td>$0</td>
+<td>$0–$390</td>
+<td>$0–$3,700</td>
+</tr>
+<tr class="even">
+<td>Map on the phone</td>
+<td>Google Maps with live traffic colours</td>
+<td>$0</td>
+<td>$0</td>
+<td>$0</td>
+</tr>
+<tr class="odd">
+<td>Login codes</td>
+<td>Sign-in codes</td>
+<td>$8–$22</td>
+<td>$115–$225</td>
+<td>$1,250–$2,250</td>
+</tr>
+<tr class="even">
+<td>Notifications</td>
+<td>Pop-up messages</td>
+<td>$0</td>
+<td>$0</td>
+<td>$0</td>
+</tr>
+<tr class="odd">
+<td>Monitoring</td>
+<td>Warns us when something breaks</td>
+<td>$0</td>
+<td>$0–$29</td>
+<td>$26–$62</td>
+</tr>
+<tr class="even">
+<td>Website and privacy page</td>
+<td>Required by the stores</td>
+<td>~$1</td>
+<td>~$1</td>
+<td>~$1</td>
+</tr>
+<tr class="odd">
+<td>App stores and app builds</td>
+<td>Apple $99/year + Expo (the service that builds the app files)</td>
+<td>$8–$27</td>
+<td>$8–$62</td>
+<td>$27–$457</td>
+</tr>
+<tr class="even">
+<td><strong>Technology total</strong></td>
+<td></td>
+<td><strong>$50–$140</strong></td>
+<td><strong>$200–$950</strong></td>
+<td><strong>$1,750–$7,800</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>People and marketing.</strong> These cost far more than the technology.</p>
+<table>
+<thead>
+<tr class="header">
+<th>What</th>
+<th>Pilot</th>
+<th>Growth</th>
+<th>Big</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Developer for fixes and updates</td>
+<td>$150–$750</td>
+<td>$1,000–$2,100</td>
+<td>$3,000–$6,000</td>
+</tr>
+<tr class="even">
+<td>Ads (Facebook, Instagram, TikTok; $0.40–$1.20 per install)</td>
+<td>$200–$1,200</td>
+<td>$800–$4,800</td>
+<td>$6,000–$36,000</td>
+</tr>
+<tr class="odd">
+<td>Social media, influencers, finding drivers</td>
+<td>$200–$600</td>
+<td>$600–$2,300</td>
+<td>$2,000–$8,000</td>
+</tr>
+<tr class="even">
+<td>Support and moderation staff</td>
+<td>$0 (you)</td>
+<td>$300–$600</td>
+<td>$1,500–$4,000</td>
+</tr>
+<tr class="odd">
+<td>Legal help</td>
+<td>$0</td>
+<td>$0</td>
+<td>$500–$2,000</td>
+</tr>
+<tr class="even">
+<td><strong>People total</strong></td>
+<td><strong>$550–$2,550</strong></td>
+<td><strong>$2,700–$9,800</strong></td>
+<td><strong>$13,000–$56,000</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Everything per month:</strong> pilot about <strong>$600–$2,700</strong> (0.9–4.1 million IQD), growth about $2,900–$10,800, big about $15,000–$64,000. Ads are your choice: spending less just means growing more slowly.</p>
+<h4 id="5-what-youd-pay-in-order">5. What you'd pay, in order</h4>
+<ol type="1">
+<li><strong>Now, for testing:</strong> $0. Supabase's free plan is enough.</li>
+<li><strong>Before publishing:</strong> Apple $99 + Google $25 + domain $11 = <strong>$135</strong>, plus the company and lawyer when you register.</li>
+<li><strong>When we go live:</strong> about <strong>$50–$140 a month</strong> for technology.</li>
+</ol>
+<p><strong>Example:</strong> launch, finish the app, and run the pilot for 6 months: about <strong>$6,200–$28,000</strong> in total (9.4–42.6 million IQD). The low end means registering in Kurdistan, few lawyer hours, small ads and doing support yourself.</p>
+<p><strong>Not included:</strong> taxes, an office, your own salary, and the CMC licence fee, which isn't published yet. If the law requires the data to stay inside Iraq, the server costs would change.</p>
+<p>The full version with sources is in <code>docs/COSTS.md</code>. Should I also turn this into a private page you can share with a partner or investor?</p>
+<hr />
+<h2 id="founder-18-december-2026">Founder, 18 December 2026</h2>
+<blockquote>
+<p>give me the file and source code in a zip file because GitHub is not available so we don't loss them</p>
+</blockquote>
+<hr />
+<h2 id="claude-18-december-2026">Claude, 18 December 2026</h2>
+<p>I've sent you two zip files (above). Please download them now, because this workspace is temporary and gets deleted after a while.</p>
+<p><strong>1. The code backup (3.5 MB). This is the one that matters:</strong></p>
+<ul>
+<li>the whole app (iPhone, Android and web)</li>
+<li>the server and the database design</li>
+<li>every document, including the cost breakdown (<code>docs/COSTS.md</code>)</li>
+<li>the tools I used to build the web preview</li>
+<li>a <code>READ-ME-FIRST.txt</code> that explains in plain words what's inside and how a developer gets it running again</li>
+</ul>
+<p><strong>2. The demo and screenshots (41 MB). This one is optional:</strong></p>
+<ul>
+<li>the playable web demo, the same one as your private claude.ai page. It's from 14 December, before the server existed.</li>
+<li>40 screenshots in English, Arabic and Kurdish</li>
+</ul>
+<p><strong>What I checked:</strong></p>
+<ul>
+<li>I unpacked the backup and compared all 643 files with the originals. Every one is identical.</li>
+<li>The unpacked app and server both build without errors, so no file is missing.</li>
+<li>The demo opens without errors from its zip.</li>
+</ul>
+<p><strong>What I left out on purpose:</strong></p>
+<ul>
+<li><strong>Downloaded libraries (1.2 GB):</strong> one command, <code>npm install</code>, brings them back.</li>
+<li><strong>Passwords and keys:</strong> none exist yet.</li>
+<li><strong>Database contents:</strong> there are only test users. The database design itself is in the backup.</li>
+<li><strong>Git history:</strong> it only had the empty starting template.</li>
+</ul>
+<p>Keep at least two copies in different places, for example Google Drive and a USB stick or your phone. When GitHub works again, the code folder can be uploaded as a private repository as it is.</p>
+<hr />
+<h2 id="founder-27-december-2026">Founder, 27 December 2026</h2>
+<blockquote>
+<p>change app name to Axiaway and give me all the files as a zip source code every thing needed to access this info in another place</p>
+</blockquote>
+</body>
+</html>

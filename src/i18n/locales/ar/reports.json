@@ -1,0 +1,93 @@
+{
+  "sheet": {
+    "title": "أبلغ عن الطريق",
+    "tilesHint": "ماذا ترى؟",
+    "subtypeTitle": "تفاصيل أكثر (اختياري)",
+    "noteLabel": "ملاحظة (اختياري)",
+    "notePlaceholder": "أضف ملاحظة قصيرة",
+    "send": "إرسال",
+    "sending": "جارٍ الإرسال…",
+    "a11yTile": "{{type}}",
+    "a11yTileSelected": "{{type}}، محدد",
+    "parked": "يمكنك إضافة ملاحظة عند التوقف"
+  },
+  "types": {
+    "traffic": "ازدحام",
+    "police": "شرطة",
+    "accident": "حادث",
+    "hazard": "خطر",
+    "checkpoint": "نقطة تفتيش",
+    "closure": "طريق مغلق"
+  },
+  "subtypes": {
+    "traffic_moderate": "متوسط",
+    "traffic_heavy": "كثيف",
+    "traffic_standstill": "متوقف تماماً",
+    "police_visible": "ظاهرة",
+    "police_hidden": "مخفية",
+    "accident_minor": "بسيط",
+    "accident_major": "كبير",
+    "hazard_object": "جسم على الطريق",
+    "hazard_pothole": "حفرة",
+    "hazard_stopped_vehicle": "مركبة متوقفة",
+    "hazard_flood": "تجمع مياه",
+    "hazard_dust": "غبار",
+    "hazard_fog": "ضباب",
+    "hazard_construction": "أعمال طريق",
+    "checkpoint_normal": "الحركة اعتيادية",
+    "checkpoint_slow": "الحركة بطيئة",
+    "checkpoint_closed": "مغلقة",
+    "closure_full": "إغلاق كامل",
+    "closure_lane": "إغلاق مسار"
+  },
+  "toast": {
+    "sent": "تم إرسال البلاغ",
+    "undo": "تراجع",
+    "undone": "تم حذف البلاغ",
+    "rateLimited": "يرجى الانتظار قليلاً",
+    "failed": "تعذّر إرسال البلاغ. حاول مرة أخرى."
+  },
+  "detail": {
+    "agoAway": "{{ago}} · {{distance}}",
+    "agoOnly": "{{ago}}",
+    "reportedBy": "بلّغ عنه {{alias}}",
+    "level": "{{level}}",
+    "stillThere": "ما زال موجوداً",
+    "notThere": "لم يعد موجوداً",
+    "thanks": "قل شكراً",
+    "thanked": "تم الشكر",
+    "remove": "حذف بلاغي",
+    "removeTitle": "حذف هذا البلاغ؟",
+    "removeBody": "لن يراه السائقون الآخرون بعد الآن.",
+    "removed": "تم حذف البلاغ",
+    "mine": "بلاغك",
+    "confirmed": "تأكيدات {{n}}",
+    "denied": "غير موجود {{n}}",
+    "thanksCount": "شكر {{n}}",
+    "votedStill": "أخبرتَ أنه ما زال موجوداً",
+    "votedNot": "أخبرتَ أنه لم يعد موجوداً",
+    "close": "إغلاق"
+  },
+  "level": {
+    "newcomer": "جديد",
+    "scout": "مستكشف",
+    "guide": "دليل",
+    "navigator": "مُلاحِظ",
+    "legend": "أسطورة"
+  },
+  "alerts": {
+    "ahead": "{{type}} أمامك · {{distance}}",
+    "more": "+{{n}}",
+    "a11y": "{{type}} أمامك بعد {{distance}}"
+  },
+  "stillThere": {
+    "title": "هل ما زال {{type}} موجوداً؟",
+    "yes": "ما زال موجوداً",
+    "no": "لم يعد موجوداً",
+    "dismiss": "تجاهل",
+    "a11y": "هل ما زال {{type}} موجوداً؟"
+  },
+  "pin": {
+    "a11y": "{{type}}، {{ago}}"
+  }
+}

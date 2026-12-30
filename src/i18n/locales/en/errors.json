@@ -1,0 +1,19 @@
+{
+  "title": {
+    "generic": "Something went wrong",
+    "offline": "You're offline"
+  },
+  "invalid_input": "Some details don't look right. Please check them and try again.",
+  "not_found": "We couldn't find that. It may have been removed.",
+  "unauthorized": "Please sign in again to continue.",
+  "forbidden": "You don't have access to this.",
+  "rate_limited": "Please wait a moment before trying again.",
+  "conflict": "This was already done. Refresh to see the latest.",
+  "seats_unavailable": "There aren't enough seats left on this trip.",
+  "code_invalid": "That code isn't right. Check it and try again.",
+  "code_expired": "This code has expired. Ask for a new one.",
+  "too_many_attempts": "Too many attempts. For your security, wait a few minutes and try again.",
+  "network": "Check your internet connection and try again.",
+  "blocked": "You can't contact this person.",
+  "unknown": "We couldn't finish that just now. Please try again."
+}

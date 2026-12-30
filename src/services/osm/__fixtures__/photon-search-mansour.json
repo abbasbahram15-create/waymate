@@ -1,0 +1,290 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "N",
+    "osm_id": 12044401997,
+    "osm_key": "place",
+    "osm_value": "suburb",
+    "type": "locality",
+    "name": "Mansour",
+    "district": "Al-Mansour Subdistrict",
+    "city": "Al-Mansour Municipality",
+    "state": "Baghdad",
+    "country": "Iraq",
+    "postcode": "10013",
+    "countrycode": "IQ"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.3390607,
+     33.3174756
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "W",
+    "osm_id": 82685715,
+    "osm_key": "amenity",
+    "osm_value": "theatre",
+    "type": "house",
+    "name": "Mansour Cinema And Theater",
+    "street": "Yafa Street",
+    "locality": "محلة 209",
+    "district": "Al-Karkh Central Subdistrict",
+    "city": "Baghdad",
+    "county": "Zawra District",
+    "state": "Baghdad",
+    "country": "Iraq",
+    "postcode": "10092",
+    "countrycode": "IQ",
+    "extent": [
+     44.3824188,
+     33.3092436,
+     44.3846258,
+     33.3084594
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.3835223,
+     33.3088394
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "W",
+    "osm_id": 1167428601,
+    "osm_key": "shop",
+    "osm_value": "mall",
+    "type": "house",
+    "name": "Mansour Mall",
+    "street": "Ahmed 'rabi Street",
+    "locality": "محلة 605",
+    "district": "Al-Mansour Subdistrict",
+    "city": "Al-Mansour Municipality",
+    "state": "Baghdad",
+    "country": "Iraq",
+    "postcode": "30041",
+    "countrycode": "IQ",
+    "extent": [
+     44.351751,
+     33.3210881,
+     44.3538563,
+     33.319509
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.3528383,
+     33.3202826
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "W",
+    "osm_id": 850615719,
+    "osm_key": "building",
+    "osm_value": "roof",
+    "type": "house",
+    "name": "Mansour Arches",
+    "street": "14 Ramadhan Street",
+    "locality": "محلة 613",
+    "district": "Al-Mansour Subdistrict",
+    "city": "Al-Mansour Municipality",
+    "state": "Baghdad",
+    "country": "Iraq",
+    "postcode": "11013",
+    "countrycode": "IQ",
+    "extent": [
+     44.3382385,
+     33.3243863,
+     44.3385986,
+     33.3243545
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.3384186,
+     33.3243704
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "N",
+    "osm_id": 11122455223,
+    "osm_key": "amenity",
+    "osm_value": "bank",
+    "type": "house",
+    "name": "Mansour Bank",
+    "street": "Al-Mansour Street",
+    "locality": "محلة 609",
+    "district": "Al-Mansour Subdistrict",
+    "city": "Al-Mansour Municipality",
+    "state": "Baghdad",
+    "country": "Iraq",
+    "postcode": "10013",
+    "countrycode": "IQ"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.3396536,
+     33.3180236
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "W",
+    "osm_id": 850615718,
+    "osm_key": "building",
+    "osm_value": "roof",
+    "type": "house",
+    "name": "Mansour Arches",
+    "street": "Al-Mansour Street",
+    "locality": "محلة 609",
+    "district": "Al-Mansour Subdistrict",
+    "city": "Al-Mansour Municipality",
+    "state": "Baghdad",
+    "country": "Iraq",
+    "postcode": "10013",
+    "countrycode": "IQ",
+    "extent": [
+     44.3385072,
+     33.3184484,
+     44.3385611,
+     33.3181852
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.3385325,
+     33.3183056
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "W",
+    "osm_id": 850615715,
+    "osm_key": "building",
+    "osm_value": "roof",
+    "type": "house",
+    "name": "Mansour Arch",
+    "street": "14 Ramadhan Street",
+    "locality": "محلة 611",
+    "district": "Al-Mansour Subdistrict",
+    "city": "Al-Mansour Municipality",
+    "state": "Baghdad",
+    "country": "Iraq",
+    "postcode": "10013",
+    "countrycode": "IQ",
+    "extent": [
+     44.3408043,
+     33.3055368,
+     44.3410589,
+     33.3054731
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.3409254,
+     33.305503
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "N",
+    "osm_id": 13189798107,
+    "osm_key": "amenity",
+    "osm_value": "restaurant",
+    "type": "house",
+    "name": "Mansour Al-Samak",
+    "street": "طريق حلــة - كربلاء",
+    "locality": "حي الطيارة",
+    "city": "Al Hillah",
+    "county": "Al-Hillah District",
+    "state": "Babil",
+    "country": "Iraq",
+    "postcode": "51001",
+    "countrycode": "IQ"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.4006534,
+     32.5109283
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "N",
+    "osm_id": 5082470623,
+    "osm_key": "office",
+    "osm_value": "government",
+    "type": "house",
+    "name": "Mansouriya Electricity Department",
+    "street": "شارع شروين",
+    "city": "Al Mansuriyah",
+    "county": "Al-Khalis District",
+    "state": "Diyala",
+    "country": "Iraq",
+    "countrycode": "IQ"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.8643249,
+     34.0705924
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "N",
+    "osm_id": 5082470721,
+    "osm_key": "amenity",
+    "osm_value": "courthouse",
+    "type": "house",
+    "name": "Mansouriya Court",
+    "street": "شارع شروين",
+    "city": "Al Mansuriyah",
+    "county": "Al-Khalis District",
+    "state": "Diyala",
+    "country": "Iraq",
+    "countrycode": "IQ"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.8666376,
+     34.0698788
+    ]
+   }
+  }
+ ]
+}

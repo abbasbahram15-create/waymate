@@ -1,0 +1,6 @@
+{
+  "CFBundleDisplayName": "Axiaway",
+  "NSLocationWhenInUseUsageDescription": "Axiaway شوێنەکەت بەکاردەهێنێت بۆ پیشاندانی نەخشەی دەوروبەرت، ڕێنمایی کردنت هەنگاو بە هەنگاو و دۆزینەوەی شۆفێرانی تەکسی نزیک لێت.",
+  "NSPhotoLibraryUsageDescription": "Axiaway وێنەکانت بەکاردەهێنێت بۆ ئەوەی وێنەی پرۆفایل و بەڵگەنامەکانی شۆفێر زیاد بکەیت.",
+  "NSCameraUsageDescription": "Axiaway کامێرا بەکاردەهێنێت بۆ ئەوەی وێنەی بەڵگەنامەکانی شۆفێر بگریت."
+}

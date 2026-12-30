@@ -1,0 +1,116 @@
+{
+  "language": {
+    "title": "Choose your language",
+    "subtitle": "You can change it any time in Settings.",
+    "applying": "Applying…"
+  },
+  "welcome": {
+    "skip": "Skip",
+    "next": "Next",
+    "start": "Get started",
+    "page": "Page {{current}} of {{total}}",
+    "slide1": {
+      "title": "Navigate in silence",
+      "body": "Clear maps and turn arrows you can read at a glance. No voice, no distractions."
+    },
+    "slide2": {
+      "title": "Beat traffic together",
+      "body": "People nearby share jams, checkpoints and hazards, so you know before you get there."
+    },
+    "slide3": {
+      "title": "Book tomorrow’s ride today",
+      "body": "Find a taxi driver heading your way, ask for a seat and agree the price in chat."
+    }
+  },
+  "phone": {
+    "title": "What’s your phone number?",
+    "subtitle": "We’ll send you a code to confirm it’s you.",
+    "country": "Iraq, country code plus 964",
+    "label": "Mobile number",
+    "placeholder": "770 123 4567",
+    "invalid": "Enter an Iraqi mobile number, like 0770 123 4567.",
+    "consent": "By continuing you agree to the",
+    "terms": "Terms",
+    "and": "and",
+    "privacy": "Privacy policy",
+    "send": "Send code",
+    "offline": "You’re offline. Connect to the internet to get your code."
+  },
+  "verify": {
+    "title": "Enter the code",
+    "codeLabel": "Six digit code",
+    "sentBy": {
+      "whatsapp": "We sent a code by WhatsApp to {{phone}}",
+      "sms": "We sent a code by SMS to {{phone}}",
+      "unknown": "We sent a code to {{phone}}"
+    },
+    "change": "Wrong number?",
+    "resendIn": "You can ask for a new code in {{time}}",
+    "resend": "Send a new code",
+    "sendSms": "Send by SMS instead",
+    "sentAgain": "New code sent",
+    "checking": "Checking…",
+    "wrong": "That code isn’t right. Tries left: {{left}}",
+    "lockedTitle": "Too many tries",
+    "locked": "For your security, please wait {{time}} before trying again.",
+    "demo": {
+      "title": "Demo mode",
+      "message": "No real message is sent. Your code is {{code}}.",
+      "fill": "Fill"
+    },
+    "offline": "You’re offline. Connect to the internet to continue."
+  },
+  "profileSetup": {
+    "title": "Set up your profile",
+    "subtitle": "This is how drivers and riders will see you.",
+    "photo": {
+      "add": "Add a photo",
+      "change": "Change photo",
+      "remove": "Remove photo",
+      "failed": "We couldn’t open that photo."
+    },
+    "name": {
+      "label": "Your name",
+      "placeholder": "Your name",
+      "hint": "2 to 40 characters",
+      "error": "Use 2 to 40 characters."
+    },
+    "usage": {
+      "title": "How will you use Axiaway?",
+      "rider": {
+        "title": "Rider",
+        "hint": "Find drivers and book seats"
+      },
+      "driver": {
+        "title": "Taxi driver",
+        "hint": "Offer seats on your trips"
+      },
+      "both": {
+        "title": "Both",
+        "hint": "Ride and drive"
+      },
+      "driverNote": "You’ll set up your car later, in the Rides tab."
+    },
+    "continue": "Continue"
+  },
+  "permissions": {
+    "title": "Two quick things",
+    "subtitle": "Both are optional and you can change them any time.",
+    "location": {
+      "title": "Location",
+      "body": "Shows you on the map, guides your route and finds drivers nearby. Only while the app is open.",
+      "allow": "Allow location",
+      "on": "Location is on",
+      "denied": "Location is off. The map will start in Baghdad."
+    },
+    "notifications": {
+      "title": "Ride reminders",
+      "body": "A quiet reminder the evening before and shortly before your ride. Never a sound.",
+      "allow": "Turn on reminders",
+      "on": "Reminders are on",
+      "denied": "Reminders are off. You can turn them on in your phone settings."
+    },
+    "notNow": "Not now",
+    "start": "Get started"
+  }
+}

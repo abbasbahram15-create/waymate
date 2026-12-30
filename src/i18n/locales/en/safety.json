@@ -1,0 +1,92 @@
+{
+  "title": "Safety centre",
+  "sos": {
+    "title": "Emergency",
+    "callNumber": "Call {{number}}",
+    "subtitle": "Tap a number to call. It’s free from any phone.",
+    "call": "Call {{service}} on {{number}}",
+    "service": {
+      "unified": "Emergency, all services",
+      "police": "Police",
+      "ambulance": "Ambulance",
+      "fire": "Fire and rescue",
+      "familyProtection": "Family protection"
+    },
+    "region": {
+      "federal": "Iraq",
+      "kurdistan": "Kurdistan Region"
+    },
+    "regionLabel": "Numbers for",
+    "note": "Checked {{date}}. Numbers can differ by province, so confirm locally.",
+    "failed": "We couldn’t start the call. Dial {{number}} on your phone."
+  },
+  "contacts": {
+    "title": "Trusted contacts",
+    "count": "{{count}} of {{max}}",
+    "summary": "People you can send your trip to",
+    "private": "Saved only on this phone, never on our servers.",
+    "empty": {
+      "title": "No contacts yet",
+      "message": "Add up to 5 people who should know about your ride."
+    },
+    "add": "Add a contact",
+    "name": "Name",
+    "namePlaceholder": "Their name",
+    "phone": "Phone number",
+    "save": "Save contact",
+    "full": "You can add up to 5 contacts.",
+    "remove": "Remove",
+    "confirmTitle": "Remove {{name}}?",
+    "confirmMessage": "They will no longer be in your trusted contacts.",
+    "added": "Contact saved",
+    "removed": "Contact removed",
+    "invalid": "Check the name and the Iraqi mobile number.",
+    "duplicate": "That number is already saved.",
+    "failed": "We couldn’t save the contact. Please try again."
+  },
+  "trip": {
+    "title": "Share my trip",
+    "message": "Send your next ride’s details to someone you trust.",
+    "none": "No confirmed ride yet. Once a driver confirms your booking you can share it here.",
+    "button": "Share trip details",
+    "open": "Open booking"
+  },
+  "tips": {
+    "title": "Safety tips",
+    "t1": "Check the driver’s name, car and plate before you get in.",
+    "t2": "Share your trip with someone you trust.",
+    "t3": "Sit in the back if you’re riding alone, and keep your phone with you.",
+    "t4": "Agree the price in chat before the ride, and pay the driver directly.",
+    "t5": "If something feels wrong, ask to stop in a busy place and call for help."
+  },
+  "report": {
+    "action": "Write to us",
+    "title": "Report a problem",
+    "hint": "To report someone, open their chat or profile and choose Report."
+  },
+  "reportUser": {
+    "reporting": "Reporting",
+    "title": "Report a person",
+    "subtitle": "Tell us what happened. Reports are private.",
+    "reason": {
+      "harassment": "Harassment or threats",
+      "unsafe_driving": "Unsafe driving",
+      "no_show": "Didn’t show up",
+      "scam": "Scam or asking for money",
+      "inappropriate": "Inappropriate behaviour",
+      "fake_profile": "Fake profile",
+      "other": "Something else"
+    },
+    "details": {
+      "label": "Details (optional)",
+      "placeholder": "What happened?"
+    },
+    "block": {
+      "title": "Also block this person",
+      "hint": "They won’t be able to message you"
+    },
+    "send": "Send report",
+    "sent": "Thank you. We’ll look into it.",
+    "missing": "We couldn’t tell who to report."
+  }
+}

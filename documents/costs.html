@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Axiaway: what it costs</title>
+<style>
+:root { color-scheme: light dark; --bg: #ffffff; --ink: #162033; --soft: #5b6579; --line: #d9dee8; --band: #f3f5fa; --accent: #1f4fd8; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0f1524; --ink: #e9edf6; --soft: #a4aec2; --line: #2c3650; --band: #182138; --accent: #8fb0ff; } }
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 860px; padding: 32px 20px 80px; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Arabic", Arial, sans-serif; }
+h1, h2, h3, h4 { line-height: 1.25; margin: 1.8em 0 0.5em; }
+h1 { font-size: 32px; margin-top: 0; } h2 { font-size: 24px; } h3 { font-size: 19px; } h4 { font-size: 17px; }
+p, ul, ol { margin: 0 0 1em; } li { margin: 0.25em 0; }
+a { color: var(--accent); overflow-wrap: anywhere; }
+table { display: block; overflow-x: auto; border-collapse: collapse; margin: 0 0 1.4em; font-size: 15px; }
+th, td { border: 1px solid var(--line); padding: 7px 10px; text-align: start; vertical-align: top; min-width: 90px; }
+th { background: var(--band); }
+blockquote { margin: 0 0 1.2em; padding: 14px 18px; background: var(--band); border-radius: 10px; }
+blockquote p:last-child { margin: 0; }
+pre { background: var(--band); padding: 14px 16px; border-radius: 10px; overflow-x: auto; font-size: 14px; line-height: 1.5; }
+code { font-family: ui-monospace, Consolas, Menlo, monospace; font-size: 0.92em; overflow-wrap: anywhere; }
+pre code { overflow-wrap: normal; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 2em 0; }
+</style>
+</head>
+<body>
+<h1 id="axiaway-what-it-costs">Axiaway: what it costs</h1>
+<p>Written on 5 December 2026 for the founder, and updated on 14 December 2026 now that the real server is built (sections 1, 3, 4 and 5). All money is in US dollars ($). 1 dollar = about 1,520 Iraqi dinars (IQD) at the official rate, and about 1,670 at the market rate.</p>
+<p>How to read this document:</p>
+<ul>
+<li><strong>Monthly users</strong> = people who open the app at least once in a month.</li>
+<li><strong>Pilot</strong> = about 1,000 monthly users (1-2 cities). <strong>Growth</strong> = about 10,000. <strong>Big</strong> = about 100,000 (all of Iraq).</li>
+<li>A range like "$50-$135" goes from the cheapest likely setup to the most expensive likely setup.</li>
+<li><strong>Estimate</strong> = our own calculation, not a price we saw on a website. Prices change, so check again before you pay.</li>
+<li><strong>Server</strong> = a computer on the internet that stores the data (accounts, chats, bookings) and does the work behind the app.</li>
+</ul>
+<h2 id="1-the-short-answer">1. The short answer</h2>
+<table>
+<thead>
+<tr class="header">
+<th>One-time costs</th>
+<th>Cost</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Launch basics: store accounts, company, lawyer, domain, test phones</td>
+<td>about $1,400-$6,400</td>
+</tr>
+<tr class="even">
+<td>Finishing the app: putting the server online, login codes, notifications, admin panel, publishing</td>
+<td>about $1,200-$5,100 with Claude + a part-time developer, or $1,500-$19,000 with a freelancer or an Iraqi agency</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr class="header">
+<th>Monthly costs</th>
+<th>Pilot (~1,000 users)</th>
+<th>Growth (~10,000 users)</th>
+<th>Big (~100,000 users)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tech bills: server, maps, login codes, app stores</td>
+<td>$50-$140</td>
+<td>$200-$950</td>
+<td>$1,750-$7,800</td>
+</tr>
+<tr class="even">
+<td>People and marketing: developer, ads, support</td>
+<td>$550-$2,550</td>
+<td>$2,700-$9,800</td>
+<td>$13,000-$56,000</td>
+</tr>
+<tr class="odd">
+<td><strong>Total per month</strong></td>
+<td><strong>about $600-$2,700</strong></td>
+<td><strong>about $2,900-$10,800</strong></td>
+<td><strong>about $15,000-$64,000</strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>The tech bills are small because the map on the phone is free, we run our own route and search server, and login codes go by WhatsApp first. The app never handles money, so there are no payment fees, and Apple and Google take nothing from rides.</li>
+<li>People and marketing cost much more than the technology. Ads are your choice: spend less and you grow more slowly.</li>
+<li>The real server (the program behind the app) is written and tested, but not online yet: putting it online needs your accounts (section 5).</li>
+<li>In dinars: launch basics about 2.1-9.7 million IQD; the pilot about 0.9-4.1 million IQD a month.</li>
+<li>Example: launch with Claude + a part-time developer, then run the pilot for 6 months: about $6,200-$28,000 in total.</li>
+</ul>
+<h2 id="2-one-time-costs-to-launch">2. One-time costs to launch</h2>
+<table>
+<thead>
+<tr class="header">
+<th>What</th>
+<th>Cost</th>
+<th>Why you need it</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Apple developer account</td>
+<td>$99 a year (about 150,500 IQD)</td>
+<td>To publish on iPhone, let testers try it (TestFlight) and send iPhone notifications.</td>
+</tr>
+<tr class="even">
+<td>Google Play developer account</td>
+<td>$25 once (about 38,000 IQD)</td>
+<td>To publish on Android. Most phones in Iraq are Android.</td>
+</tr>
+<tr class="odd">
+<td>D-U-N-S number</td>
+<td>$0</td>
+<td>A free company ID number. Apple and Google ask companies for it. It can take up to about 30 days. Never pay a middleman to "speed it up".</td>
+</tr>
+<tr class="even">
+<td>Company registration (limited company, "LLC")</td>
+<td>about $1,000-$3,000</td>
+<td>Kurdistan Region: government fees about $50, 2-4 weeks. Federal Iraq: fees about $330-$990, plus about $1,500 for a lawyer or agent. This includes the IQD 1,000,000 capital (about $660), which stays the company's money.</td>
+</tr>
+<tr class="odd">
+<td>Lawyer: licences and terms review</td>
+<td>about $300-$1,500 (estimate)</td>
+<td>To answer the questions in section 7. Ask for a fixed price in writing.</td>
+</tr>
+<tr class="even">
+<td>Terms of service and privacy policy</td>
+<td>$0-$300</td>
+<td>Apple, Google and the CMC rules require them. Start with a generator (Termly has a free basic policy) or an Arab freelancer ($10-$250), then the lawyer checks them.</td>
+</tr>
+<tr class="odd">
+<td>Domain name (.com)</td>
+<td>about $11 a year</td>
+<td>For the website, the privacy page, email and the server address.</td>
+</tr>
+<tr class="even">
+<td>.iq domain (optional)</td>
+<td>about 60,000 IQD a year ($36-$40)</td>
+<td>A local name. Buy it from an Iraqi reseller: from abroad it costs $260-$330.</td>
+</tr>
+<tr class="odd">
+<td>SMS sender name "Axiaway"</td>
+<td>$0 (no fee listed)</td>
+<td>Asiacell blocks unregistered sender names since 1 July 2026. Registration takes 5-10 working days.</td>
+</tr>
+<tr class="even">
+<td>Test phones</td>
+<td>$0-$600 (estimate, not researched)</td>
+<td>One cheap Android phone and one used iPhone, if you don't have them.</td>
+</tr>
+<tr class="odd">
+<td>Mac computer</td>
+<td>$0</td>
+<td>Not needed: Expo builds the iPhone app in the cloud.</td>
+</tr>
+<tr class="even">
+<td>Logo and store pictures (optional)</td>
+<td>$0-$500 (estimate)</td>
+<td>The app screens are already designed.</td>
+</tr>
+<tr class="odd">
+<td>Check of Arabic and Kurdish texts (optional)</td>
+<td>$0-$300 (estimate)</td>
+<td>Our translations are drafts. Native speakers should read them.</td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td><strong>about $1,400-$6,400</strong></td>
+<td>Most of it is the company and the lawyer.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Pay with a bank debit or credit card in your own name that works for online payments in dollars. Google does not accept prepaid cards.</li>
+<li>Faster start without a company: open personal Apple and Google accounts now. Google then needs 12 testers who keep the app for 14 days in a row before you can publish (about 3 weeks in total). A company account skips this and shows the company name as the seller. A personal Google account can become a company account later.</li>
+</ul>
+<h2 id="3-monthly-running-costs-by-size">3. Monthly running costs by size</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Service (what it does)</th>
+<th>Pilot ~1,000</th>
+<th>Growth ~10,000</th>
+<th>Big ~100,000</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Database: Supabase Pro in Frankfurt, used as a plain Postgres database with map support (accounts, chat, bookings, reports, profile photos; driver documents in its private file storage)</td>
+<td>$25-$30</td>
+<td>$30-$85</td>
+<td>$330-$600</td>
+</tr>
+<tr class="even">
+<td>API server: our own server program on rented servers in Frankfurt, next to the database (estimate)</td>
+<td>$0-$12 (on the route server at first)</td>
+<td>$25-$60 (2 servers)</td>
+<td>$110-$400 (4-8 servers)</td>
+</tr>
+<tr class="odd">
+<td>Map on the phone: Google Maps, with live traffic colours</td>
+<td>$0</td>
+<td>$0</td>
+<td>$0</td>
+</tr>
+<tr class="even">
+<td>Routing: OSRM (free route software) on our own server</td>
+<td>$7-$48</td>
+<td>$20-$100 (main + spare)</td>
+<td>$20-$300 (2-3 servers)</td>
+</tr>
+<tr class="odd">
+<td>Place search: Photon (free search software) on the same server</td>
+<td>$0 extra</td>
+<td>$0 extra</td>
+<td>$0 extra</td>
+</tr>
+<tr class="even">
+<td>Google search backup (optional, with a spending limit)</td>
+<td>$0</td>
+<td>$0-$390</td>
+<td>$0-$3,700</td>
+</tr>
+<tr class="odd">
+<td>Login codes: WhatsApp first, SMS as backup</td>
+<td>$8-$22</td>
+<td>$115-$225</td>
+<td>$1,250-$2,250</td>
+</tr>
+<tr class="even">
+<td>Notifications (messages that pop up on the phone)</td>
+<td>$0</td>
+<td>$0</td>
+<td>$0</td>
+</tr>
+<tr class="odd">
+<td>Monitoring (warns us when something breaks)</td>
+<td>$0</td>
+<td>$0-$29</td>
+<td>$26-$62</td>
+</tr>
+<tr class="even">
+<td>Website and privacy page (Cloudflare Pages + domain)</td>
+<td>~$1</td>
+<td>~$1</td>
+<td>~$1</td>
+</tr>
+<tr class="odd">
+<td>App stores and builds (Apple $99 a year + Expo)</td>
+<td>$8-$27</td>
+<td>$8-$62</td>
+<td>$27-$457</td>
+</tr>
+<tr class="even">
+<td>Backup copy outside Supabase (Cloudflare R2)</td>
+<td>$0</td>
+<td>$0</td>
+<td>$0</td>
+</tr>
+<tr class="odd">
+<td><strong>Tech bills total</strong></td>
+<td><strong>~$50-$140</strong></td>
+<td><strong>~$200-$950</strong></td>
+<td><strong>~$1,750-$7,800</strong></td>
+</tr>
+<tr class="even">
+<td>Developer for fixes and updates</td>
+<td>$150-$750</td>
+<td>$1,000-$2,100</td>
+<td>$3,000-$6,000</td>
+</tr>
+<tr class="odd">
+<td>Ads (Facebook, Instagram, TikTok)</td>
+<td>$200-$1,200</td>
+<td>$800-$4,800</td>
+<td>$6,000-$36,000</td>
+</tr>
+<tr class="even">
+<td>Social media, influencers, finding drivers</td>
+<td>$200-$600</td>
+<td>$600-$2,300</td>
+<td>$2,000-$8,000</td>
+</tr>
+<tr class="odd">
+<td>Support and moderation staff</td>
+<td>$0 (you)</td>
+<td>$300-$600</td>
+<td>$1,500-$4,000</td>
+</tr>
+<tr class="even">
+<td>Legal and compliance help</td>
+<td>$0</td>
+<td>$0</td>
+<td>$500-$2,000</td>
+</tr>
+<tr class="odd">
+<td><strong>People and marketing total</strong></td>
+<td><strong>~$550-$2,550</strong></td>
+<td><strong>~$2,700-$9,800</strong></td>
+<td><strong>~$13,000-$56,000</strong></td>
+</tr>
+</tbody>
+</table>
+<p>What we assumed:</p>
+<ul>
+<li><strong>Pilot:</strong> 1-2 cities. About 300 people use the app on a normal day, and at most about 40 at the same moment (about 15-25 requests to our server a second). 30,000 drives and 60,000 searches a month. About 500 login codes a month; 20-35% of them go by SMS. Photos under 1 GB. A developer for 15-30 hours a month. 500-1,000 new installs a month at $0.40-$1.20 each.</li>
+<li><strong>Growth:</strong> 4-6 cities. 300,000 drives and 600,000 searches a month. About 5,000 login codes. About 400 people online at the same moment, so about 150-220 requests to our server a second at busy times. One local full-time developer (about $1,300-$1,700) or 40-60 freelance hours. 2,000-4,000 new installs a month.</li>
+<li><strong>Big:</strong> all of Iraq. 3 million drives and 6 million searches a month (50-100 requests a second at busy times). About 50,000 login codes. About 4,000 people online at the same moment, so about 1,500-2,200 requests to our server a second at busy times. 2-3 developers, 3-6 support staff, 15,000-30,000 new installs a month.</li>
+<li>The high "Google search backup" numbers mean 1 in 10 searches also asks Google. Without it, the tech bills are about $200-$560 (growth) and $1,750-$4,100 (big).</li>
+<li><strong>How the app talks to our server:</strong> while it is open, the app asks for new messages and trip news every 4 seconds, for nearby people every 20 seconds, for reports every 30 seconds and for traffic every minute, and sends the user's position at most every 5 seconds while moving (once a minute standing still). In the background it asks nothing. This keeps no connection open, which suits Iraqi mobile networks. At the big size, asking less often when nothing happens would cut the server bill (section 4).</li>
+<li>Ads: test with $10-$50 a day first and measure the real cost per install before you spend more. TikTok needs at least $50 a day per campaign.</li>
+<li>Not included: VAT and taxes, an office, your own salary, CMC licence fees (not published yet). Server sizes are estimates: test with real users before choosing.</li>
+</ul>
+<h2 id="4-recommended-setup-for-iraq-low-cost">4. Recommended setup for Iraq (low cost)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Part</th>
+<th>Use this</th>
+<th>Cost</th>
+<th>Avoid</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Map</td>
+<td>Google Maps on the phone, with Google's free live-traffic layer (the only live traffic we could confirm for Iraq). Colour the map with a style file.</td>
+<td>$0</td>
+<td>A Google "Map ID" (a cloud style setting): it makes every map opening paid, about $1,750 a month at 10,000 users.</td>
+</tr>
+<tr class="even">
+<td>Routes</td>
+<td>OSRM on our own server, with the free OpenStreetMap data for Iraq (88 MB, updated daily). The cheapest server (Hetzner, about $7) has limited new customers since June 2026; a DigitalOcean 8 GB server is $48.</td>
+<td>$7-$48 a month</td>
+<td>Google for all routes and searches: about $1,300 a month at 1,000 users and $9,300 at 10,000. The free public OSRM server is not allowed for real apps.</td>
+</tr>
+<tr class="odd">
+<td>Place search</td>
+<td>Photon on the same server, with Arabic, Kurdish and English names. A "Search Google" button for places we can't find, with a monthly limit.</td>
+<td>$0 + limited backup</td>
+<td>The public Photon and Nominatim servers: they block heavy use.</td>
+</tr>
+<tr class="even">
+<td>Server and database</td>
+<td>Our own server program (built, in the <code>backend</code> folder) on a rented server in Frankfurt, Germany, at first on the same server as the routes. The database: Supabase in Frankfurt too (there is no Middle East location), the Free plan while building and Pro ($25) at launch. The app only talks to our own address, like api.yourname.com, so a block of supabase.co (this happened in the UAE, Yemen and India) does not reach users, and we can move the database or the server without an app update. The server works with any Postgres database, so it can also move to an Iraqi data centre. Copy the data every week to Cloudflare R2.</td>
+<td>$25-$42 a month</td>
+<td>The Free plan for the public app (no backups, and it pauses after a week without use). Keeping the only copy of the data in a Gulf data centre (war damage hit Gulf data centres in 2026).</td>
+</tr>
+<tr class="odd">
+<td>Login codes</td>
+<td>Code by WhatsApp first: Meta charges $0.0079 a code (to at most 250 people a day until it has verified your business); OTPIQ charges about 25 IQD and works from day one. If it does not arrive in about 20 seconds: SMS through an Iraqi company (OTPIQ: 80-250 IQD under its own sender name, 110-250 IQD under our registered name "Axiaway"; BulkSMS Iraq: 150-365 IQD). Keep Infobip (about $0.24 an SMS) for emergencies.</td>
+<td>$8-$22 a month</td>
+<td>SMS only, through Twilio ($0.55 a code) or Firebase ($0.22): $1,000-$2,700 a month at 10,000 users. Telegram as the only way (it was blocked in 2023 and 2026).</td>
+</tr>
+<tr class="even">
+<td>Live updates</td>
+<td>The app asks our server, only while it is open: new messages and trip news every 4 seconds, nearby people every 20 seconds, reports every 30 seconds, traffic every minute. No connections to keep open.</td>
+<td>included above</td>
+<td>Streaming everybody's position live: over $10,000 a month at 100,000 users.</td>
+</tr>
+<tr class="odd">
+<td>Notifications, monitoring, website, builds</td>
+<td>Expo push + Firebase Cloud Messaging; Sentry and UptimeRobot free plans; Cloudflare Pages; Expo's free build plan.</td>
+<td>~$1 a month</td>
+<td>Buying a Mac: not needed.</td>
+</tr>
+</tbody>
+</table>
+<p>Protect the money: lock every Google key to the Axiaway app. Turn on only the Google services we use. Set daily limits and budget alerts. Send Google search requests through our server, so a stolen key cannot cost you money.</p>
+<p>When the app grows:</p>
+<ul>
+<li><strong>Before 5,000 users:</strong> get the CMC answer (its startup exemption covers up to 5,000 users).</li>
+<li><strong>About 8,000-10,000 users:</strong> a bigger database (Small, then Medium), a second API server and a spare route server. Turn off Supabase's spending limit and use billing alerts instead, so the database is not held back when the app uses more than the plan includes. Add Sentry Team ($26 a month) when there is more than one developer, and Expo Starter ($19 a month) for faster builds.</li>
+<li><strong>About 50,000-100,000 users:</strong> a Large database (XL if tests show it is needed), 4-8 API servers and 2-3 route and search servers. Make the app ask less often when nothing is happening, or switch live updates to an open connection: either cuts the server bill. Compare prices with a database at the same company as the API servers: traffic between them is then free, while Supabase charges for traffic above what the plan includes. Backups that can restore any minute of the last 7 days ($100 a month). A part-time server administrator for map updates. Ask the WhatsApp and SMS companies for volume prices.</li>
+<li><strong>Better routes with traffic:</strong> use our own drivers' speeds and jam reports to update route times every few minutes. If needed, ask Google for a live-traffic arrival time only when a user taps for it ($10 per 1,000 after 5,000 free a month), with a monthly limit.</li>
+<li><strong>If Google will not open a billing account from Iraq:</strong> even the free map needs one, and Iraq is reportedly not on Google's sign-up list. Use a company or a card in a supported country (for example the UAE, Jordan or Turkey), or a Google reseller. Or switch to the free MapLibre + OpenFreeMap map: it works offline but has no live traffic. Our web preview already uses it.</li>
+</ul>
+<h2 id="5-finishing-the-app">5. Finishing the app</h2>
+<p>The app works today with a demo server. The real server is now written and tested too (14 December 2026): accounts and sign-in codes with limits against abuse, driver profiles, trips, bookings, chat, live trips, reports, votes and reputation, with privacy rules so each person sees only what they may see. The app switches to it with one setting. To go live, this work is left:</p>
+<ol type="1">
+<li><strong>Put the server online (needs your accounts):</strong> the database, the server, an api. address on your domain with HTTPS, daily backups, a clean-up every 10 minutes, and private storage for driver documents.</li>
+<li><strong>Login codes:</strong> connect the WhatsApp and SMS companies (Iraqi +964 numbers only). The limits against abuse are built; only the sending is missing, and any code company can be plugged in.</li>
+<li><strong>Notifications:</strong> reminders, new messages and booking answers when the app is closed. Not built yet: today the app only gets news while it is open.</li>
+<li><strong>Route and search server:</strong> OSRM and Photon with Iraq data in Arabic, Kurdish and English, updated every month.</li>
+<li><strong>Admin panel:</strong> a private web page for your team to check driver documents (licence, taxi permit, car registration), approve or reject drivers, answer complaints, and remove bad reports or users. The CMC rules ask for complaint handling and moderation.</li>
+<li><strong>Offline care:</strong> keep the last maps, routes and unsent messages during exam-day internet cuts.</li>
+<li><strong>Publishing:</strong> store pages in Arabic and English (the stores have no Kurdish, but the app itself is in Kurdish). Privacy forms. Account deletion in the app and on a web page. Test accounts with fixed codes for Apple's reviewers.</li>
+<li><strong>Testing and security:</strong> real phones on Asiacell, Zain and Korek, a load test of the server, and an independent security check.</li>
+</ol>
+<table>
+<thead>
+<tr class="header">
+<th>Who builds it</th>
+<th>How</th>
+<th>Cost (one time, estimate)</th>
+<th>Good to know</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Claude + a part-time developer</td>
+<td>Claude writes most of the code, as now. A developer in Iraq at $10-$25 an hour (estimate), for 80-130 hours, sets up accounts and servers, tests on phones and publishes. A senior developer checks security (10-20 hours at $40-$60). Claude plan: $20-$200 a month.</td>
+<td>about $1,200-$5,100</td>
+<td>Cheapest. Needs a few hours of your time every week. The code stays in the same style as now.</td>
+</tr>
+<tr class="even">
+<td>Freelancer in Iraq or Kurdistan</td>
+<td>150-300 hours at $10-$25 (estimate)</td>
+<td>$1,500-$7,500</td>
+<td>Quality varies a lot: ask to see apps they published.</td>
+</tr>
+<tr class="odd">
+<td>Freelancer elsewhere in the region (for example Egypt)</td>
+<td>150-300 hours at about $25-$40</td>
+<td>$4,000-$12,000</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Iraqi agency</td>
+<td>$25-$49 an hour, plus project management and testing</td>
+<td>$5,000-$19,000</td>
+<td>A team and a contract, but slower to change things.</td>
+</tr>
+<tr class="odd">
+<td>Premium agency</td>
+<td>$100-$149 an hour</td>
+<td>$15,000-$45,000</td>
+<td>Not needed now.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>For comparison: a full ride app built from zero by an outside team costs $60,000-$120,000. Most of Axiaway is already built, so only the rest is priced here.</li>
+<li>Time: about 2-3 months (estimate). The company, the store accounts and the licence questions set the pace more than the code.</li>
+<li>Get 3 fixed-price offers and pay by milestones, or through escrow (a service that holds the money until the work is delivered). You own the Apple, Google, Expo, Supabase and Google Cloud accounts and the code; add developers as team members.</li>
+</ul>
+<h2 id="6-how-the-app-could-pay-for-itself-later">6. How the app could pay for itself later</h2>
+<p>Start free: free for riders and 0% commission for drivers. The price is agreed in chat and the app never touches money. This is a good selling point, because Baly takes 20% of every fare.</p>
+<p>What other apps in Iraq charge drivers (for context only):</p>
+<table>
+<thead>
+<tr class="header">
+<th>App</th>
+<th>What drivers pay</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Baly</td>
+<td>20% of each fare (raised from 15%; drivers protested in 2026)</td>
+</tr>
+<tr class="even">
+<td>Careem (owned by Uber)</td>
+<td>Not published for Iraq (15% in Egypt)</td>
+</tr>
+<tr class="odd">
+<td>Road Captain</td>
+<td>From 12%, no subscription (the app's own claim)</td>
+</tr>
+<tr class="even">
+<td>Hader Captain</td>
+<td>0%; drivers set their own prices</td>
+</tr>
+<tr class="odd">
+<td>Captain Khatk (Baghdad)</td>
+<td>"A small percentage". It matches daily commuters with drivers: the closest idea to Axiaway.</td>
+</tr>
+<tr class="even">
+<td>Lezzoo Taxi (Erbil)</td>
+<td>Not published</td>
+</tr>
+</tbody>
+</table>
+<p>Ideas for later:</p>
+<ol type="1">
+<li><strong>Driver subscription:</strong> a small monthly fee to post trips, for example after 3 free months. Example only: 300 drivers × 15,000 IQD (about $10) = about $3,000 a month, enough for the growth-stage tech bills.</li>
+<li><strong>Featured drivers:</strong> a driver pays to be shown first in a neighbourhood for a week, clearly marked "Featured".</li>
+<li><strong>Business accounts:</strong> companies, universities and hospitals pay monthly to organise rides for staff or students with verified drivers.</li>
+<li><strong>Local ads on the map (like Waze):</strong> shops, car washes and restaurants pay to show a pin or a card.</li>
+</ol>
+<p>Be careful: Apple and Google may call a driver subscription or a featured listing a "digital feature". Then it must be sold through their own in-app payment, and they keep a share. Google does not yet let Iraq-based accounts sell inside apps. Rides themselves have no store fee. Business accounts and ads are sold to companies, not inside the app, so they are usually simpler. Check the store rules with the lawyer before you build any paid feature, and never take a cut of ride fares through the app.</p>
+<h2 id="7-things-we-cannot-price-exactly-yet">7. Things we cannot price exactly yet</h2>
+<ul>
+<li><strong>CMC licence</strong> (Communications and Media Commission, the telecom regulator): its rules of 17 February 2025 call ride apps "on-demand service platforms". Fees are not published. Startups with up to 5,000 users can ask for an exemption. Every platform must name a liaison officer, moderate content, offer a complaint channel and protect data, and may have to keep data inside Iraq "where necessary". If so, the server costs above will change: our server can move to an Iraqi data centre (it works with any Postgres database), but we have not priced Iraqi hosting. It is unclear if these rules apply in the Kurdistan Region.</li>
+<li><strong>Transport permits:</strong> we found no special licence for taxi-booking apps, from the federal government or the Kurdistan Regional Government (KRG). Get this in writing. Only licensed taxis may carry paying passengers: a private car can be fined up to IQD 100,000.</li>
+<li><strong>Ministry of Trade e-commerce licence</strong> (Regulation No. 4 of 2025, valid 3 years): probably not needed when the app never handles money, but not confirmed.</li>
+<li><strong>Taxes and accounting:</strong> not researched. In the Kurdistan Region a company must also appoint a legal adviser and an auditor and show an office lease.</li>
+<li><strong>"Police" and "checkpoint" reports:</strong> sensitive in Iraq. In October 2026 the minister spoke about banning Waze, then said there is no ban. Apple's rules also limit checkpoint alerts. We may need softer words, such as "traffic control".</li>
+<li><strong>Google's map rules:</strong> Google's terms limit building a Google-Maps-like navigation app on its map. A lawyer should check our setup. If it is not allowed, we can use the free MapLibre map (no live traffic). Or we pay for Google's own navigation kit (Navigation SDK): $25 per 1,000 trips after 1,000 free a month, which is thousands of dollars a month at 10,000 users.</li>
+<li><strong>Cards and Google billing:</strong> some Iraqi cards stopped working for foreign online payments in 2026, and Google Cloud reportedly does not accept Iraq at sign-up. You may need a foreign or company card; the cost depends on the bank.</li>
+<li><strong>Exchange rate:</strong> prices in dinars can change.</li>
+</ul>
+<p>Questions for a local lawyer:</p>
+<ol type="1">
+<li>Do we need the CMC on-demand platform licence, or can we get the startup exemption? What are the fees? Who can be our liaison officer? Must the data stay in Iraq?</li>
+<li>Do the CMC rules apply in the Kurdistan Region? Do we need KRG permission as well?</li>
+<li>Where should we register the company? Must we register in every governorate where we work?</li>
+<li>Do the Ministry of Trade e-commerce rules apply if we never touch money?</li>
+<li>Do we need a permit from the Ministry of Transport, the Interior Ministry or the KRG?</li>
+<li>Can users report "police" and "checkpoints"? Which words are safe?</li>
+<li>Which taxes do we pay, and what does an accountant or auditor cost?</li>
+<li>What is our responsibility if something goes wrong during a ride? What must the terms say?</li>
+<li>Please review our terms and privacy policy in Arabic, Kurdish and English.</li>
+<li>If we charge drivers later, how do we collect the money legally, and how is it taxed?</li>
+</ol>
+<h2 id="8-sources">8. Sources</h2>
+<p>The date after each link is the date the page shows. "read" means the page shows no date, so we give the day we read it.</p>
+<ul>
+<li><strong>App stores and builds:</strong> <a href="https://developer.apple.com/programs/enroll/">https://developer.apple.com/programs/enroll/</a> (read Dec 2026) · <a href="https://developer.apple.com/support/D-U-N-S/">https://developer.apple.com/support/D-U-N-S/</a> (read Dec 2026) · <a href="https://developer.apple.com/testflight/">https://developer.apple.com/testflight/</a> (read Dec 2026) · <a href="https://support.google.com/googleplay/android-developer/answer/6112435?hl=en">https://support.google.com/googleplay/android-developer/answer/6112435?hl=en</a> (2026) · <a href="https://support.google.com/googleplay/android-developer/answer/14151465?hl=en">https://support.google.com/googleplay/android-developer/answer/14151465?hl=en</a> (rule changed 11 Dec 2024) · <a href="https://support.google.com/googleplay/android-developer/answer/16260648?hl=en">https://support.google.com/googleplay/android-developer/answer/16260648?hl=en</a> (read Dec 2026) · <a href="https://support.google.com/googleplay/android-developer/answer/9858738?hl=en">https://support.google.com/googleplay/android-developer/answer/9858738?hl=en</a> (read Dec 2026) · <a href="https://expo.dev/pricing">https://expo.dev/pricing</a> (Nov 2026) · <a href="https://docs.expo.dev/billing/usage-based-pricing/">https://docs.expo.dev/billing/usage-based-pricing/</a> (3 Nov 2026) · <a href="https://docs.expo.dev/submit/ios/">https://docs.expo.dev/submit/ios/</a> (read Dec 2026)</li>
+<li><strong>Server, database, hosting:</strong> <a href="https://supabase.com/pricing">https://supabase.com/pricing</a> · <a href="https://supabase.com/docs/guides/platform/cost-control">https://supabase.com/docs/guides/platform/cost-control</a> · <a href="https://supabase.com/docs/guides/platform/manage-your-usage/realtime-messages">https://supabase.com/docs/guides/platform/manage-your-usage/realtime-messages</a> · <a href="https://supabase.com/docs/guides/realtime/limits">https://supabase.com/docs/guides/realtime/limits</a> · <a href="https://supabase.com/docs/guides/platform/compute-and-disk">https://supabase.com/docs/guides/platform/compute-and-disk</a> · <a href="https://supabase.com/docs/guides/platform/manage-your-usage/custom-domains">https://supabase.com/docs/guides/platform/manage-your-usage/custom-domains</a> · <a href="https://supabase.com/docs/guides/platform/regions">https://supabase.com/docs/guides/platform/regions</a> (all read 5 Dec 2026) · <a href="https://supabase.com/docs/guides/auth/auth-hooks/send-sms-hook">https://supabase.com/docs/guides/auth/auth-hooks/send-sms-hook</a> (2026) · <a href="https://betterstack.com/community/guides/web-servers/hetzner-cloud-review/">https://betterstack.com/community/guides/web-servers/hetzner-cloud-review/</a> (29 Oct 2026) · <a href="https://www.hetzner.com/cloud/regular-performance/">https://www.hetzner.com/cloud/regular-performance/</a> · <a href="https://www.hetzner.com/cloud/cost-optimized/">https://www.hetzner.com/cloud/cost-optimized/</a> · <a href="https://www.digitalocean.com/pricing/droplets">https://www.digitalocean.com/pricing/droplets</a> · <a href="https://sentry.io/pricing/">https://sentry.io/pricing/</a> · <a href="https://uptimerobot.com/pricing/">https://uptimerobot.com/pricing/</a> · <a href="https://firebase.google.com/pricing">https://firebase.google.com/pricing</a> · <a href="https://developers.cloudflare.com/pages/platform/limits/">https://developers.cloudflare.com/pages/platform/limits/</a> · <a href="https://developers.cloudflare.com/r2/pricing/">https://developers.cloudflare.com/r2/pricing/</a> · <a href="https://porkbun.com/products/domains">https://porkbun.com/products/domains</a> (all read 5 Dec 2026) · <a href="https://esite-iq.com/en/domain-registration">https://esite-iq.com/en/domain-registration</a> (2026) · <a href="https://www.101domain.com/iq.htm">https://www.101domain.com/iq.htm</a> (Jul 2026)</li>
+<li><strong>Maps, routes, search:</strong> <a href="https://developers.google.com/maps/billing-and-pricing/pricing">https://developers.google.com/maps/billing-and-pricing/pricing</a> · <a href="https://developers.google.com/maps/billing-and-pricing/sku-details/maps">https://developers.google.com/maps/billing-and-pricing/sku-details/maps</a> · <a href="https://developers.google.com/maps/billing-and-pricing/sku-details/routes">https://developers.google.com/maps/billing-and-pricing/sku-details/routes</a> · <a href="https://developers.google.com/maps/billing-and-pricing/sku-details/places">https://developers.google.com/maps/billing-and-pricing/sku-details/places</a> · <a href="https://developers.google.com/maps/documentation/places/web-service/session-pricing">https://developers.google.com/maps/documentation/places/web-service/session-pricing</a> · <a href="https://developers.google.com/maps/documentation/navigation/ios-sdk/coverage-nav-sdk">https://developers.google.com/maps/documentation/navigation/ios-sdk/coverage-nav-sdk</a> · <a href="https://developers.google.com/maps/coverage">https://developers.google.com/maps/coverage</a> (all read 5 Dec 2026) · <a href="https://download.geofabrik.de/asia/iraq/index.html">https://download.geofabrik.de/asia/iraq/index.html</a> (5 Dec 2026) · <a href="https://github.com/Project-OSRM/osrm-backend/wiki/Demo-server">https://github.com/Project-OSRM/osrm-backend/wiki/Demo-server</a> (17 Dec 2020) · <a href="https://github.com/Project-OSRM/osrm-backend/wiki/Disk-and-Memory-Requirements">https://github.com/Project-OSRM/osrm-backend/wiki/Disk-and-Memory-Requirements</a> (24 Nov 2021) · <a href="https://photon.komoot.io/">https://photon.komoot.io/</a> · <a href="https://operations.osmfoundation.org/policies/nominatim/">https://operations.osmfoundation.org/policies/nominatim/</a> · <a href="https://openfreemap.org/">https://openfreemap.org/</a> (all read 5 Dec 2026)</li>
+<li><strong>Login codes:</strong> <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing">https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing</a> (rate card of 1 Oct 2026) · <a href="https://partner-docs.gupshup.io/changelog/october-2026">https://partner-docs.gupshup.io/changelog/october-2026</a> (Oct 2026) · <a href="https://developers.facebook.com/docs/whatsapp/messaging-limits">https://developers.facebook.com/docs/whatsapp/messaging-limits</a> (read 5 Dec 2026) · <a href="https://otpiq.com/">https://otpiq.com/</a> (2026) · <a href="https://bulksmsiraq.com/">https://bulksmsiraq.com/</a> (2026) · <a href="https://www.infobip.com/sms/pricing">https://www.infobip.com/sms/pricing</a> (4 Dec 2026) · <a href="https://www.twilio.com/en-us/sms/pricing/iq">https://www.twilio.com/en-us/sms/pricing/iq</a> (Nov 2026) · <a href="https://www.twilio.com/en-us/user-authentication-identity/pricing/verify">https://www.twilio.com/en-us/user-authentication-identity/pricing/verify</a> (Oct 2026) · <a href="https://www.twilio.com/en-us/guidelines/iq/sms">https://www.twilio.com/en-us/guidelines/iq/sms</a> (2026) · <a href="https://www.budgetsms.net/sms-gateway-pricing/iq/iraq/">https://www.budgetsms.net/sms-gateway-pricing/iq/iraq/</a> (2 Dec 2026) · <a href="https://cloud.google.com/identity-platform/pricing">https://cloud.google.com/identity-platform/pricing</a> (read 5 Dec 2026)</li>
+<li><strong>People, company, legal:</strong> <a href="https://www.truelancer.com/react-native-freelancers-in-iraq">https://www.truelancer.com/react-native-freelancers-in-iraq</a> (2026) · <a href="https://appdevelopmentcompanies.co/local-agencies/iq/react-native/app-developers/iraq">https://appdevelopmentcompanies.co/local-agencies/iq/react-native/app-developers/iraq</a> (5 Dec 2026) · <a href="https://superbcompanies.com/categories/react-native-development-companies-in-egypt/">https://superbcompanies.com/categories/react-native-development-companies-in-egypt/</a> (Jul 2026) · <a href="https://lemon.io/rate-calculator/react-native/">https://lemon.io/rate-calculator/react-native/</a> (Q3 2026) · <a href="https://www.playroll.com/employment-cost/iraq">https://www.playroll.com/employment-cost/iraq</a> (2026) · <a href="https://techsy.io/en/blog/mobile-app-cost">https://techsy.io/en/blog/mobile-app-cost</a> (2026) · <a href="https://brocoders.com/blog/top-ride-sharing-app-development-companies/">https://brocoders.com/blog/top-ride-sharing-app-development-companies/</a> (1 Dec 2026) · <a href="https://claude.com/pricing">https://claude.com/pricing</a> (read 5 Dec 2026) · <a href="https://corpsec.io/jurisdiction/iraq/guides/cost">https://corpsec.io/jurisdiction/iraq/guides/cost</a> (Sep 2026) · <a href="https://business.digital.gov.krd/en/guidelines/local-company">https://business.digital.gov.krd/en/guidelines/local-company</a> (fees from 2017, read 2026) · <a href="https://small-projects.org/%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%B4%D8%B1%D9%83%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82/">https://small-projects.org/%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%B4%D8%B1%D9%83%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82/</a> (14 Mar 2024) · <a href="https://lawzana.com/investment-business-structuring-lawyers/iraq">https://lawzana.com/investment-business-structuring-lawyers/iraq</a> (2026) · <a href="https://termly.io/pricing/">https://termly.io/pricing/</a> (Dec 2026) · <a href="https://mostaql.com/go/1256137">https://mostaql.com/go/1256137</a> (2026) · <a href="https://cmc.iq/ar/wp-content/uploads/2025/03/Framework-regulations-for-digital-platforms-and-services-en.pdf">https://cmc.iq/ar/wp-content/uploads/2025/03/Framework-regulations-for-digital-platforms-and-services-en.pdf</a> (17 Feb 2025) · <a href="https://www.kurdistan24.net/en/story/926655">https://www.kurdistan24.net/en/story/926655</a> (18 Jul 2026) · <a href="https://www.legal500.com/intelligence/iraq/corporate-commercial-law/iraq%27s-new-e-commerce-regulation">https://www.legal500.com/intelligence/iraq/corporate-commercial-law/iraq%27s-new-e-commerce-regulation</a> (11 Jul 2025) · <a href="https://naynawaalghad.tv/%D8%BA%D8%B1%D8%A7%D9%85%D8%A9-100-%D8%A3%D9%84%D9%81-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1-%D9%85%D9%86%D8%B9-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA-%D8%A7/%D8%A7%D9%84%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9/">https://naynawaalghad.tv/%D8%BA%D8%B1%D8%A7%D9%85%D8%A9-100-%D8%A3%D9%84%D9%81-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1-%D9%85%D9%86%D8%B9-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA-%D8%A7/%D8%A7%D9%84%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9/</a> (24 Sep 2025) · <a href="https://shafaq.com/en/Economy/Iraq-raises-official-dollar-rate-to-1-520-IQD">https://shafaq.com/en/Economy/Iraq-raises-official-dollar-rate-to-1-520-IQD</a> (7 Oct 2026)</li>
+<li><strong>Marketing and competitors:</strong> <a href="https://adindex.ru/publication/analitics/search/342586/img/mobile-app-trends-2026.pdf">https://adindex.ru/publication/analitics/search/342586/img/mobile-app-trends-2026.pdf</a> (Feb 2026) · <a href="https://ads.tiktok.com/help/article/budget?lang=en">https://ads.tiktok.com/help/article/budget?lang=en</a> (Jul 2026) · <a href="https://iraq.shafaqna.com/AR/623987/">https://iraq.shafaqna.com/AR/623987/</a> (8 Jun 2026) · <a href="https://www.careem.com/en-AE/iraq-rides/">https://www.careem.com/en-AE/iraq-rides/</a> (2026) · <a href="https://apps.apple.com/us/app/-/id6756763225">https://apps.apple.com/us/app/-/id6756763225</a> (2026) · <a href="https://apps.apple.com/app/id6494988364">https://apps.apple.com/app/id6494988364</a> (26 Apr 2025) · <a href="https://apps.apple.com/us/app/%D9%83%D8%A7%D8%A8%D8%AA%D9%86-%D8%AE%D8%B7%D9%83/id6755015238">https://apps.apple.com/us/app/%D9%83%D8%A7%D8%A8%D8%AA%D9%86-%D8%AE%D8%B7%D9%83/id6755015238</a> (2026) · <a href="https://www.iraqinews.com/?p=216836">https://www.iraqinews.com/?p=216836</a> (6 Nov 2026)</li>
+<li><strong>API server (14 December 2026 update):</strong> our own estimates from the server prices above (Supabase, DigitalOcean, Hetzner) and the app's request rates; no new price research.</li>
+<li><strong>Notes without one single link:</strong> some Iraq facts come from our researchers' reading of news, store rules and developer forums in 2025-2026: problems with Iraqi cards abroad, Google Cloud's sign-up country list, Google's merchant country list, Apple's rule on checkpoint alerts, blocks of supabase.co in other countries, damage to Gulf data centres, exam-day internet cuts, the Waze ban debate, Telegram blocks and the share of Android phones.</li>
+</ul>
+</body>
+</html>

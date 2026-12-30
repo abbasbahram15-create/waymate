@@ -1,0 +1,216 @@
+{
+ "code": "Ok",
+ "routes": [
+  {
+   "legs": [
+    {
+     "steps": [
+      {
+       "intersections": [
+        {
+         "out": 0,
+         "entry": [
+          true
+         ],
+         "bearings": [
+          314
+         ],
+         "location": [
+          44.434567,
+          33.345437
+         ]
+        },
+        {
+         "out": 2,
+         "in": 1,
+         "entry": [
+          false,
+          false,
+          true
+         ],
+         "bearings": [
+          105,
+          135,
+          315
+         ],
+         "location": [
+          44.430987,
+          33.348242
+         ]
+        },
+        {
+         "out": 3,
+         "in": 1,
+         "entry": [
+          true,
+          false,
+          false,
+          true
+         ],
+         "bearings": [
+          45,
+          135,
+          225,
+          315
+         ],
+         "location": [
+          44.43072,
+          33.348442
+         ]
+        }
+       ],
+       "driving_side": "right",
+       "maneuver": {
+        "bearing_after": 314,
+        "bearing_before": 0,
+        "location": [
+         44.434567,
+         33.345437
+        ],
+        "type": "depart"
+       },
+       "geometry": {
+        "coordinates": [
+         [
+          44.434567,
+          33.345437
+         ],
+         [
+          44.434107,
+          33.345805
+         ],
+         [
+          44.433544,
+          33.346242
+         ],
+         [
+          44.430987,
+          33.348242
+         ],
+         [
+          44.43072,
+          33.348442
+         ],
+         [
+          44.430647,
+          33.348498
+         ]
+        ],
+        "type": "LineString"
+       },
+       "ref": "20",
+       "name": "شارع فلسطين",
+       "mode": "driving",
+       "weight": 27.5,
+       "duration": 27.5,
+       "distance": 498.5
+      },
+      {
+       "intersections": [
+        {
+         "in": 0,
+         "entry": [
+          true
+         ],
+         "bearings": [
+          132
+         ],
+         "location": [
+          44.430647,
+          33.348498
+         ]
+        }
+       ],
+       "driving_side": "right",
+       "maneuver": {
+        "bearing_after": 0,
+        "bearing_before": 312,
+        "location": [
+         44.430647,
+         33.348498
+        ],
+        "type": "arrive"
+       },
+       "geometry": {
+        "coordinates": [
+         [
+          44.430647,
+          33.348498
+         ],
+         [
+          44.430647,
+          33.348498
+         ]
+        ],
+        "type": "LineString"
+       },
+       "ref": "20",
+       "name": "شارع فلسطين",
+       "mode": "driving",
+       "weight": 0,
+       "duration": 0,
+       "distance": 0
+      }
+     ],
+     "weight": 27.5,
+     "summary": "شارع فلسطين",
+     "duration": 27.5,
+     "distance": 498.5
+    }
+   ],
+   "weight_name": "routability",
+   "geometry": {
+    "coordinates": [
+     [
+      44.434567,
+      33.345437
+     ],
+     [
+      44.434107,
+      33.345805
+     ],
+     [
+      44.433544,
+      33.346242
+     ],
+     [
+      44.430987,
+      33.348242
+     ],
+     [
+      44.43072,
+      33.348442
+     ],
+     [
+      44.430647,
+      33.348498
+     ]
+    ],
+    "type": "LineString"
+   },
+   "weight": 27.5,
+   "duration": 27.5,
+   "distance": 498.5
+  }
+ ],
+ "waypoints": [
+  {
+   "hint": "rJwAgP___38hAAAAQgAAAAAAAADcAAAAqfRuQiOnbEIAAAAAzmXGQyEAAABCAAAAAAAAANwAAAD3HgAAhwSmAp3P_AGKBKYCoM_8AQAAnxMAAAAA",
+   "location": [
+    44.434567,
+    33.345437
+   ],
+   "name": "شارع فلسطين",
+   "distance": 0.434434666
+  },
+  {
+   "hint": "-_3-gv___38EAAAACgAAAAAAAAAAAAAAOFETQSi3FkEAAAAAAAAAAAQAAAAKAAAAAAAAAAAAAAD3HgAAN_WlApLb_AE69aUClNv8AQAAjxMAAAAA",
+   "location": [
+    44.430647,
+    33.348498
+   ],
+   "name": "شارع فلسطين",
+   "distance": 0.3566904207
+  }
+ ]
+}

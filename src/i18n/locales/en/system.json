@@ -1,0 +1,93 @@
+{
+  "demo": {
+    "reply": {
+      "greeting": "Hello! How can I help?",
+      "outside": "Great, I'll be there in a moment.",
+      "late": "No problem, I'll wait for you.",
+      "onMyWay": "Great, see you soon.",
+      "whereExactly": "I'll pick you up at the point you set in the app.",
+      "price": "Send me an offer with the price button and I'll confirm.",
+      "thanks": "You're welcome! Have a good day.",
+      "generic1": "Okay, noted.",
+      "generic2": "Sure, no problem.",
+      "generic3": "Got it. See you then.",
+      "offerAccepted": "Deal, that works for me. See you then!",
+      "counterOffer": "That's a bit low for me. How about this?",
+      "bookingAccepted": "Your seat is confirmed. See you at the pickup point!",
+      "bookingDeclined": "Sorry, I can't take this booking.",
+      "locationReceived": "Thanks, I can see the location.",
+      "onTheWay": "I'm on my way to pick you up.",
+      "arrived": "I've arrived at the pickup point.",
+      "riderThanks": "Thank you! See you at the pickup point.",
+      "riderOfferAccepted": "Okay, agreed.",
+      "riderCounter": "That's a bit much for me. Could you do this price?"
+    },
+    "seed": {
+      "askSeat": "Hi, is there a free seat on your morning trip?",
+      "driverYes": "Hi! Yes, I leave early from {{area}}.",
+      "seeYouTomorrow": "See you tomorrow at the pickup point.",
+      "bookedEvening": "Hello, I requested two seats on your evening trip.",
+      "willConfirm": "Hi! I'll confirm your request shortly.",
+      "groupWelcome": "Welcome! Please be at the pickup point five minutes early.",
+      "groupThanks": "Thanks, see you tomorrow!",
+      "riderAsk": "Hello, can you pick me up near the main road?",
+      "riderAccepted": "Thank you for accepting my request!"
+    },
+    "review": {
+      "punctual": "Very punctual and polite.",
+      "cleanCar": "Clean car and safe driving.",
+      "waited": "Friendly driver, waited a few minutes for me.",
+      "comfortable": "Comfortable car with good air conditioning.",
+      "again": "Smooth trip, I would ride again.",
+      "informed": "A bit late but kept me informed.",
+      "goodRider": "On time and friendly."
+    },
+    "bio": {
+      "commute": "I drive between home and work every day and have free seats.",
+      "teacher": "Retired teacher. I drive in the mornings.",
+      "taxi": "Taxi driver for many years. Calm, safe driving.",
+      "student": "Engineering student, I drive to campus every day.",
+      "downtown": "I work downtown and take riders on my way.",
+      "family": "Family car, quiet rides."
+    },
+    "note": {
+      "quiet": "Quiet ride, Quran radio in the morning",
+      "noFood": "No food in the car, please",
+      "smallBags": "Small bags only",
+      "ac": "Air conditioning always on"
+    },
+    "tripNote": {
+      "mainRoad": "Pickups along the main road only.",
+      "wait": "I can wait a few minutes."
+    },
+    "reportNote": {
+      "laneBlocked": "One lane blocked",
+      "slow": "Moving slowly near the bridge"
+    },
+    "area": {
+      "center": "City centre",
+      "north": "North district",
+      "south": "South district",
+      "east": "East district",
+      "west": "West district",
+      "university": "University area",
+      "market": "Market area",
+      "oldTown": "Old town",
+      "newTown": "New district",
+      "industrial": "Industrial area"
+    },
+    "road": {
+      "main": "Main road",
+      "ring": "Ring road",
+      "market": "Market street",
+      "university": "University road"
+    }
+  },
+  "notifications": {
+    "channelName": "Ride reminders",
+    "eveningTitle": "Your ride is tomorrow at {{time}}",
+    "eveningBody": "With {{driver}}, from {{from}} to {{to}}. Be at the pickup point a few minutes early.",
+    "soonTitle": "Your ride leaves in {{duration}}",
+    "soonBody": "{{driver}} picks you up at {{pickup}}."
+  }
+}

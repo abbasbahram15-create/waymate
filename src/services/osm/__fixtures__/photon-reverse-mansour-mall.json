@@ -1,0 +1,37 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "W",
+    "osm_id": 1167428601,
+    "osm_key": "shop",
+    "osm_value": "mall",
+    "type": "house",
+    "name": "Mansour Mall",
+    "street": "Ahmed 'rabi Street",
+    "locality": "محلة 605",
+    "district": "Al-Mansour Subdistrict",
+    "city": "Al-Mansour Municipality",
+    "state": "Baghdad",
+    "country": "Iraq",
+    "postcode": "30041",
+    "countrycode": "IQ",
+    "extent": [
+     44.351751,
+     33.3210881,
+     44.3538563,
+     33.319509
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.3528383,
+     33.3202826
+    ]
+   }
+  }
+ ]
+}

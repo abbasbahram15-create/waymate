@@ -1,0 +1,163 @@
+{
+  "title": "Settings",
+  "groups": {
+    "preferences": "Preferences",
+    "privacyAccount": "Privacy and account",
+    "app": "App"
+  },
+  "summary": {
+    "on": "On",
+    "off": "Off"
+  },
+  "language": {
+    "title": "Language",
+    "restart": "Changing between English and Arabic or Kurdish flips the layout, so the app may restart once to apply it.",
+    "numbers": {
+      "title": "Numbers",
+      "auto": "Automatic",
+      "arab": "Arabic ٠١٢",
+      "latn": "Western 012",
+      "hint": "Automatic uses Arabic-Indic digits for Arabic and Kurdish, and Western digits for English.",
+      "preview": "Example: {{value}}"
+    }
+  },
+  "appearance": {
+    "title": "Appearance",
+    "system": "Same as phone",
+    "light": "Light",
+    "dark": "Dark",
+    "hint": "Dark mode is easier on the eyes at night."
+  },
+  "guidance": {
+    "title": "Map and guidance",
+    "silent": "Axiaway never speaks. Guidance is always on screen.",
+    "showTraffic": {
+      "title": "Traffic",
+      "hint": "Colour busy roads on the map"
+    },
+    "showReports": {
+      "title": "Road reports",
+      "hint": "Show jams, checkpoints and hazards"
+    },
+    "showNearby": {
+      "title": "Nearby Axiaway users",
+      "hint": "Show small cars of people near you"
+    },
+    "vibrate": {
+      "title": "Vibrate before turns",
+      "hint": "A short buzz instead of a voice"
+    },
+    "keepOn": {
+      "title": "Keep the screen on",
+      "hint": "While you navigate"
+    }
+  },
+  "privacy": {
+    "title": "Privacy",
+    "visibilityTitle": "Who sees me on the map",
+    "visible": {
+      "title": "Visible",
+      "hint": "People nearby see a small car at your rough place"
+    },
+    "anonymous": {
+      "title": "Anonymous",
+      "hint": "Shown as a car, without your profile"
+    },
+    "ghost": {
+      "title": "Ghost",
+      "hint": "Not shared at all"
+    },
+    "shareArea": {
+      "title": "Share my area as a driver",
+      "hint": "Riders see your base area, never an address"
+    },
+    "note": "Your phone number is never shown to other people."
+  },
+  "notifications": {
+    "title": "Notifications",
+    "rideReminders": {
+      "title": "Ride reminders",
+      "hint": "The evening before and shortly before your ride"
+    },
+    "chatMessages": {
+      "title": "Chat messages",
+      "hint": "When a driver or rider writes to you"
+    },
+    "reportConfirmations": {
+      "title": "Report updates",
+      "hint": "When people confirm your road reports"
+    },
+    "system": "Notifications are also controlled in your phone’s settings. Axiaway never plays a sound."
+  },
+  "blocked": {
+    "title": "Blocked people",
+    "empty": {
+      "title": "No blocked people",
+      "message": "People you block can’t message you, and their trips and reports are hidden from you."
+    },
+    "unblock": "Unblock",
+    "unblocked": "{{name}} was unblocked",
+    "offline": "You’re offline. Showing what we saved earlier.",
+    "confirmTitle": "Unblock {{name}}?",
+    "confirmMessage": "They will be able to contact you again."
+  },
+  "account": {
+    "title": "Account",
+    "phone": "Phone number",
+    "signedInAs": "Signed in as",
+    "signOut": {
+      "title": "Sign out",
+      "confirmTitle": "Sign out of Axiaway?",
+      "confirmMessage": "Your settings stay on this phone.",
+      "confirm": "Sign out"
+    },
+    "delete": {
+      "title": "Delete account",
+      "hint": "Remove your account and data for good",
+      "firstTitle": "Delete your account?",
+      "firstMessage": "This removes your profile, bookings and chats. It can’t be undone.",
+      "firstAction": "Continue",
+      "secondTitle": "Are you absolutely sure?",
+      "secondMessage": "Everything will be deleted from our service and from this phone.",
+      "secondAction": "Delete my account",
+      "failed": "We couldn’t delete your account just now. Please try again."
+    }
+  },
+  "about": {
+    "title": "About",
+    "version": "Version {{version}}",
+    "tagline": "Silent navigation, road reports and tomorrow’s rides for Iraq.",
+    "osm": "Map data © OpenStreetMap contributors",
+    "osmHint": "Open data under the ODbL licence",
+    "terms": "Terms of use",
+    "privacy": "Privacy policy",
+    "licences": "Open-source licences",
+    "licencesIntro": "Axiaway is built with the open-source projects below. Thank you to everyone who makes them.",
+    "demo": {
+      "title": "Demo mode",
+      "message": "Everything here is sample data stored on this device. No real messages, calls or payments happen.",
+      "reset": "Reset demo data",
+      "confirmTitle": "Reset demo data?",
+      "confirmMessage": "Sample trips, chats and your changes are replaced with fresh ones, and you’ll go back to the start.",
+      "confirm": "Reset",
+      "done": "Demo data reset"
+    }
+  },
+  "legal": {
+    "close": "Close",
+    "terms": {
+      "title": "Terms of use",
+      "p1": "Axiaway helps neighbours share road information and find taxi rides. You drive and ride at your own responsibility and follow traffic laws.",
+      "p2": "Rides are agreed between rider and driver. Axiaway never handles money, and the price is always agreed in chat.",
+      "p3": "Be respectful. Harassment, scams and false reports can lead to a blocked account.",
+      "p4": "These are summary terms for the demo. The full legal text will be published before launch."
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "p1": "Your phone number is used only to sign you in. It is never shown to other people.",
+      "p2": "Your exact location stays on your phone. Others see only a rough area, rounded to a few hundred metres.",
+      "p3": "Your trusted contacts are saved only on this phone. You can delete your account and data in Settings, Account.",
+      "p4": "This is a summary for the demo. The full policy will be published before launch."
+    }
+  }
+}

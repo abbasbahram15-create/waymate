@@ -1,0 +1,310 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "R",
+    "osm_id": 16141105,
+    "osm_key": "place",
+    "osm_value": "city",
+    "type": "city",
+    "name": "Abadan",
+    "county": "Abadan County",
+    "state": "Khuzestan",
+    "country": "Iran",
+    "countrycode": "IR",
+    "extra": {
+     "admin_level": "7"
+    },
+    "extent": [
+     48.212011,
+     30.4016822,
+     48.3539522,
+     30.294851
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2591475,
+     30.3636097
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "R",
+    "osm_id": 20101673,
+    "osm_key": "place",
+    "osm_value": "island",
+    "type": "other",
+    "name": "Abadan Island",
+    "county": "Abadan County",
+    "state": "Khuzestan",
+    "country": "Iran",
+    "countrycode": "IR",
+    "extent": [
+     48.1651139,
+     30.4338334,
+     48.7018604,
+     29.9155875
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.5036442,
+     30.1744125
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "W",
+    "osm_id": 217958792,
+    "osm_key": "aeroway",
+    "osm_value": "aerodrome",
+    "type": "house",
+    "name": "Abadan international Airport",
+    "street": "بن بست هلال",
+    "district": "امیرآباد",
+    "city": "Abadan",
+    "county": "Abadan County",
+    "state": "Khuzestan",
+    "country": "Iran",
+    "postcode": "63159-73971",
+    "countrycode": "IR",
+    "extent": [
+     48.213754,
+     30.3826559,
+     48.2453184,
+     30.3509428
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2284395,
+     30.3668469
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "W",
+    "osm_id": 400653617,
+    "osm_key": "landuse",
+    "osm_value": "industrial",
+    "type": "locality",
+    "name": "Abadan Khuzestan Power Plant",
+    "city": "Bahmanshir-e Shomali Rural District",
+    "county": "Abadan County",
+    "state": "Khuzestan",
+    "country": "Iran",
+    "countrycode": "IR",
+    "extent": [
+     48.3541273,
+     30.405751,
+     48.3635554,
+     30.3975986
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.358841,
+     30.4016565
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "W",
+    "osm_id": 203470198,
+    "osm_key": "landuse",
+    "osm_value": "industrial",
+    "type": "locality",
+    "name": "Abadan Oil Refinery",
+    "district": "ایستگاه ۷",
+    "city": "Abadan",
+    "county": "Abadan County",
+    "state": "Khuzestan",
+    "country": "Iran",
+    "countrycode": "IR",
+    "extent": [
+     48.2655647,
+     30.3633739,
+     48.2949439,
+     30.3352852
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2797763,
+     30.3488884
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "W",
+    "osm_id": 1475970767,
+    "osm_key": "landuse",
+    "osm_value": "industrial",
+    "type": "locality",
+    "name": "Abadan Refinery power station",
+    "district": "بریم",
+    "city": "Abadan",
+    "county": "Abadan County",
+    "state": "Khuzestan",
+    "country": "Iran",
+    "countrycode": "IR",
+    "extent": [
+     48.2682586,
+     30.3419437,
+     48.2706935,
+     30.3398801
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.269476,
+     30.3409118
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "W",
+    "osm_id": 683351443,
+    "osm_key": "highway",
+    "osm_value": "trunk",
+    "type": "street",
+    "name": "Abadan - Ahwaz Hwy",
+    "district": "ایستگاه ۷",
+    "city": "Bahmanshir-e Shomali Rural District",
+    "county": "Abadan County",
+    "state": "Khuzestan",
+    "country": "Iran",
+    "postcode": "63159-73971",
+    "countrycode": "IR",
+    "extent": [
+     48.2869201,
+     30.390625,
+     48.2902577,
+     30.3789181
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2887722,
+     30.3846989
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "W",
+    "osm_id": 1454630355,
+    "osm_key": "highway",
+    "osm_value": "trunk",
+    "type": "street",
+    "name": "Abadan - Ahwaz Hwy",
+    "district": "مارد",
+    "city": "Khorramshahr",
+    "county": "Khoramshahr County",
+    "state": "Khuzestan",
+    "country": "Iran",
+    "countrycode": "IR",
+    "extent": [
+     48.3167238,
+     30.5013713,
+     48.3185008,
+     30.4928879
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3174166,
+     30.4971606
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "W",
+    "osm_id": 683340310,
+    "osm_key": "highway",
+    "osm_value": "trunk",
+    "type": "street",
+    "name": "Abadan - Ahwaz Hwy",
+    "district": "فرهنگیان",
+    "city": "Bahmanshir-e Shomali Rural District",
+    "county": "Abadan County",
+    "state": "Khuzestan",
+    "country": "Iran",
+    "postcode": "63157-74212",
+    "countrycode": "IR",
+    "extent": [
+     48.290302,
+     30.4915569,
+     48.3164258,
+     30.3908208
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3031159,
+     30.4412782
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "W",
+    "osm_id": 683638326,
+    "osm_key": "tourism",
+    "osm_value": "museum",
+    "type": "house",
+    "name": "Abadan gasoline House Museum",
+    "street": "Shahrdari",
+    "locality": "امیری",
+    "district": "منطقه ۱",
+    "city": "Abadan",
+    "county": "Abadan County",
+    "state": "Khuzestan",
+    "country": "Iran",
+    "postcode": "63168-67414",
+    "countrycode": "IR",
+    "extent": [
+     48.2845533,
+     30.3370776,
+     48.2850527,
+     30.3366985
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2848027,
+     30.336864
+    ]
+   }
+  }
+ ]
+}

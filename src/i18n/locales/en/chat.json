@@ -1,0 +1,209 @@
+{
+  "seatCount_one": "{{value}} seat",
+  "seatCount_other": "{{value}} seats",
+  "peopleCount_one": "{{value}} person",
+  "peopleCount_other": "{{value}} people",
+  "inbox": {
+    "title": "Inbox",
+    "subtitle": "Chats with drivers and riders",
+    "emptyTitle": "No chats yet",
+    "emptyMessage": "Find a driver near you and say hello. Your chats will show up here.",
+    "emptyAction": "Find a driver",
+    "offline": "You're offline. Showing your saved chats; they refresh when you're back online.",
+    "groupTitle": "Trip group",
+    "groupMembers": "{{names}}",
+    "unreadA11y": "{{name}}, {{count}} unread. {{preview}}",
+    "mutedA11y": "Muted",
+    "muted": "Muted",
+    "noMessages": "No messages yet",
+    "preview": {
+      "you": "You: {{text}}",
+      "offer": "Price offer: {{price}}",
+      "yourOffer": "You offered {{price}}",
+      "location": "Shared a location",
+      "yourLocation": "You shared a location"
+    },
+    "actions": {
+      "mute": "Mute notifications",
+      "unmute": "Unmute notifications",
+      "delete": "Delete chat",
+      "block": "Block {{name}}",
+      "unblock": "Unblock {{name}}",
+      "open": "Open chat"
+    },
+    "deleteConfirm": {
+      "title": "Delete this chat?",
+      "message": "It disappears from this phone only. It comes back if a new message arrives.",
+      "confirm": "Delete"
+    },
+    "blockConfirm": {
+      "title": "Block {{name}}?",
+      "message": "You will not get their messages, and they will not see your reports or trips. You can unblock them in Settings.",
+      "confirm": "Block"
+    },
+    "deleted": "Chat deleted",
+    "blocked": "{{name}} is blocked",
+    "unblocked": "{{name}} is unblocked",
+    "muteOn": "Notifications muted",
+    "muteOff": "Notifications on"
+  },
+  "header": {
+    "driver": "Driver",
+    "rider": "Rider",
+    "verified": "Verified",
+    "openProfile": "Open profile of {{name}}",
+    "menu": "Chat menu",
+    "typing": "typing…",
+    "tripGroup": "Trip group",
+    "members": "{{names}}"
+  },
+  "menu": {
+    "profile": "View profile",
+    "trip": "View trip",
+    "block": "Block {{name}}",
+    "unblock": "Unblock {{name}}",
+    "report": "Report {{name}}",
+    "blockConfirm": {
+      "title": "Block {{name}}?",
+      "message": "You will not get their messages, and they will not see your reports or trips. You can unblock them in Settings.",
+      "confirm": "Block"
+    }
+  },
+  "trip": {
+    "banner": "{{when}}",
+    "view": "View trip",
+    "route": "{{from}} to {{to}}"
+  },
+  "safety": {
+    "title": "Chat safely",
+    "notice": "Keep chats respectful. Axiaway never asks for money or card details.",
+    "dismiss": "Got it"
+  },
+  "list": {
+    "loading": "Loading messages…",
+    "loadError": "We couldn't load this chat.",
+    "empty": "Say hello to {{name}}",
+    "emptyGroup": "Say hello to your trip group",
+    "earlier": "Earlier messages",
+    "loadingEarlier": "Loading earlier messages…",
+    "newMessages": "New messages",
+    "toNewest": "Go to the newest message",
+    "offline": "You're offline. Showing saved messages.",
+    "retryLoad": "Try again"
+  },
+  "message": {
+    "you": "You",
+    "from": "{{name}} says",
+    "sentAt": "Sent at {{time}}",
+    "link": "Link: {{link}}"
+  },
+  "status": {
+    "sending": "Sending…",
+    "sent": "Sent",
+    "delivered": "Delivered",
+    "read": "Read",
+    "failed": "Not sent · Tap to retry",
+    "failedA11y": "Not sent. Double tap to try again.",
+    "retrying": "Sending again…"
+  },
+  "typing": {
+    "one": "{{name}} is typing",
+    "many": "People are typing"
+  },
+  "quick": {
+    "label": "Quick replies",
+    "outside": "I'm outside",
+    "late": "5 minutes late",
+    "onMyWay": "On my way",
+    "whereExactly": "Where exactly?"
+  },
+  "composer": {
+    "placeholder": "Write a message",
+    "send": "Send message",
+    "offer": "Suggest a price",
+    "location": "Share location",
+    "more": "More",
+    "counter": "{{count}} left",
+    "blocked": "You blocked {{name}}. Unblock them to send messages.",
+    "unblock": "Unblock",
+    "offlineSend": "You're offline. Your message is saved and can be sent when you're back online."
+  },
+  "card": {
+    "title": "This looks like a card number",
+    "message": "Never share card details in a chat. Axiaway never asks for them, and anyone who does may be trying to cheat you.",
+    "edit": "Edit message",
+    "sendAnyway": "Send anyway"
+  },
+  "link": {
+    "title": "Open this link?",
+    "message": "{{host}} is outside Axiaway. Only open links from people you trust.",
+    "open": "Open link",
+    "copied": "Link copied",
+    "failed": "We couldn't open this link"
+  },
+  "offer": {
+    "sheetTitle": "Suggest a price",
+    "amount": "Amount",
+    "presets": "Common amounts",
+    "custom": "Other amount",
+    "customLabel": "Your amount (IQD)",
+    "customPlaceholder": "For example 4000",
+    "customError": "Enter an amount between {{min}} and {{max}}.",
+    "per": "Price for",
+    "perSeat": "Per seat",
+    "perTrip": "Whole trip",
+    "perSeatAmount": "{{amount}} per seat",
+    "perTripAmount": "{{amount}} per trip",
+    "summary": "You suggest {{price}}",
+    "note": "You agree on the price here and pay the driver directly. Axiaway never handles money.",
+    "send": "Send offer",
+    "cardTitle": "Price offer",
+    "yourOffer": "Your offer",
+    "theirOffer": "Offer from {{name}}",
+    "accept": "Accept",
+    "decline": "Decline",
+    "pending": "Waiting for a reply",
+    "pendingYou": "Reply to this offer",
+    "accepted": "Agreed",
+    "declined": "Declined",
+    "withdrawn": "Replaced by a new offer",
+    "acceptedToast": "Price agreed: {{price}}",
+    "declinedToast": "Offer declined",
+    "payDirect": "Pay the driver directly.",
+    "a11y": "{{who}} {{price}}. {{status}}"
+  },
+  "location": {
+    "title": "Shared location",
+    "pickup": "Pickup point",
+    "mine": "My location",
+    "share": "Share location",
+    "shareTitle": "Share your location?",
+    "shareMessage": "Only {{name}} will see it in this chat.",
+    "shareMessageGroup": "Everyone in this chat will see it.",
+    "shareConfirm": "Share",
+    "show": "Navigate there",
+    "pickupShared": "Pickup point shared",
+    "sharedToast": "Location shared"
+  },
+  "errors": {
+    "rateLimited": "You're sending messages too fast. Try again in {{seconds}} s.",
+    "blocked": "You can't message this person.",
+    "generic": "That message didn't go through. Tap it to try again."
+  },
+  "system": {
+    "someone": "Someone",
+    "unknown": "Update",
+    "bookingRequested": "{{name}} asked for {{seats}}.",
+    "bookingConfirmed": "{{name}} confirmed the booking.",
+    "bookingDeclined": "{{name}} declined the booking.",
+    "bookingCancelled": "{{name}} cancelled the booking.",
+    "riderJoined": "{{name}} joined the trip.",
+    "riderLeft": "{{name}} left the trip.",
+    "tripStarted": "The trip has started.",
+    "tripCompleted": "The trip is complete. Thank you for riding.",
+    "tripCancelled": "The trip was cancelled.",
+    "tripCancelledReason": "The trip was cancelled: {{reason}}",
+    "priceAgreed": "Price agreed: {{price}}. Pay the driver directly.",
+    "pickedUp": "{{name}} was picked up."
+  }
+}
